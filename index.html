@@ -1,0 +1,1213 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Area">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1c1b19" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<title>Area</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201024%201024%22%3E%0A%3Cdefs%3E%0A%3CradialGradient%20id%3D%22ibg%22%20cx%3D%2250%25%22%20cy%3D%2240%25%22%20r%3D%2278%25%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%233b2a1f%22%2F%3E%3Cstop%20offset%3D%22.55%22%20stop-color%3D%22%231e1611%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230e0a08%22%2F%3E%3C%2FradialGradient%3E%0A%3CradialGradient%20id%3D%22iorb%22%20cx%3D%2236%25%22%20cy%3D%2231%25%22%20r%3D%2280%25%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23ffe6b8%22%2F%3E%3Cstop%20offset%3D%22.33%22%20stop-color%3D%22%23ec9a60%22%2F%3E%3Cstop%20offset%3D%22.7%22%20stop-color%3D%22%23ad4a21%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%235a210c%22%2F%3E%3C%2FradialGradient%3E%0A%3CradialGradient%20id%3D%22iglow%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2250%25%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23eaa66a%22%20stop-opacity%3D%22.5%22%2F%3E%3Cstop%20offset%3D%22.6%22%20stop-color%3D%22%23eaa66a%22%20stop-opacity%3D%22.12%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23eaa66a%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%0A%3ClinearGradient%20id%3D%22igold%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23f6e2ad%22%2F%3E%3Cstop%20offset%3D%22.5%22%20stop-color%3D%22%23cfa65c%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%238c6628%22%2F%3E%3C%2FlinearGradient%3E%0A%3CradialGradient%20id%3D%22isat%22%20cx%3D%2240%25%22%20cy%3D%2235%25%22%20r%3D%2270%25%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff3d2%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c79a4e%22%2F%3E%3C%2FradialGradient%3E%0A%3C%2Fdefs%3E%0A%3Crect%20width%3D%221024%22%20height%3D%221024%22%20fill%3D%22url%28%23ibg%29%22%2F%3E%0A%3Ccircle%20cx%3D%22512%22%20cy%3D%22512%22%20r%3D%22470%22%20fill%3D%22url%28%23iglow%29%22%2F%3E%0A%3Cg%20fill%3D%22%23f3dca4%22%3E%3Ccircle%20cx%3D%22190%22%20cy%3D%22230%22%20r%3D%224%22%20opacity%3D%22.7%22%2F%3E%3Ccircle%20cx%3D%22842%22%20cy%3D%22820%22%20r%3D%225%22%20opacity%3D%22.55%22%2F%3E%3Ccircle%20cx%3D%22860%22%20cy%3D%22300%22%20r%3D%223%22%20opacity%3D%22.6%22%2F%3E%3Ccircle%20cx%3D%22170%22%20cy%3D%22760%22%20r%3D%223.5%22%20opacity%3D%22.5%22%2F%3E%3Ccircle%20cx%3D%22300%22%20cy%3D%22880%22%20r%3D%222.5%22%20opacity%3D%22.5%22%2F%3E%3Ccircle%20cx%3D%22720%22%20cy%3D%22140%22%20r%3D%222.5%22%20opacity%3D%22.5%22%2F%3E%3C%2Fg%3E%0A%3Ccircle%20cx%3D%22512%22%20cy%3D%22512%22%20r%3D%22368%22%20fill%3D%22none%22%20stroke%3D%22url%28%23igold%29%22%20stroke-width%3D%229%22%20opacity%3D%22.85%22%2F%3E%0A%3Ccircle%20cx%3D%22512%22%20cy%3D%22512%22%20r%3D%22250%22%20fill%3D%22url%28%23iorb%29%22%2F%3E%0A%3Ccircle%20cx%3D%22512%22%20cy%3D%22512%22%20r%3D%22250%22%20fill%3D%22none%22%20stroke%3D%22%23ffd8a3%22%20stroke-opacity%3D%22.28%22%20stroke-width%3D%224%22%2F%3E%0A%3Cellipse%20cx%3D%22426%22%20cy%3D%22402%22%20rx%3D%2298%22%20ry%3D%2262%22%20fill%3D%22%23fff%22%20opacity%3D%22.26%22%20transform%3D%22rotate%28-24%20426%20402%29%22%2F%3E%0A%3Ccircle%20cx%3D%22749%22%20cy%3D%22229%22%20r%3D%2244%22%20fill%3D%22%232a1e16%22%2F%3E%3Ccircle%20cx%3D%22749%22%20cy%3D%22229%22%20r%3D%2244%22%20fill%3D%22%23eaa66a%22%20opacity%3D%22.18%22%2F%3E%0A%3Ccircle%20cx%3D%22749%22%20cy%3D%22229%22%20r%3D%2230%22%20fill%3D%22url%28%23isat%29%22%2F%3E%0A%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1c1b19);--side:light-dark(#f8f8f7,#161513);--ink:light-dark(#18181a,#efebe2);--mut:light-dark(#6f6e6b,#a7a197);--pan:light-dark(#ffffff,#252421);--line:light-dark(#e9e8e5,#35332f);--soft:light-dark(#f3f3f1,#2d2b28);--hov:light-dark(#f1f1ef,#2a2926);--acc:light-dark(#b0532f,#df8b60);--gold:light-dark(#a1803f,#d4b274);--serif:"Newsreader",Georgia,serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:400;line-height:1.1;margin:0;letter-spacing:-.01em}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}
+[hidden]{display:none!important}
+.ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.mark{flex:none;overflow:visible}
+.mark .sat{transform-box:view-box;transform-origin:50px 50px;animation:spin 14s linear infinite}
+.mark .core{transform-box:fill-box;transform-origin:center;animation:breathe 4s ease-in-out infinite}
+.think .mark .sat{animation-duration:1.1s}
+.think .mark .core{animation-duration:1.2s}
+.happy .mark .core{filter:drop-shadow(0 0 10px var(--gold))}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes breathe{50%{transform:scale(1.06)}}
+#top{padding-top:env(safe-area-inset-top);height:calc(58px + env(safe-area-inset-top))}
+#side{padding-top:calc(16px + env(safe-area-inset-top));padding-bottom:calc(12px + env(safe-area-inset-bottom))}
+#t-chat{min-height:calc(100dvh - 58px - env(safe-area-inset-top))}
+main{padding-left:max(18px,env(safe-area-inset-left));padding-right:max(18px,env(safe-area-inset-right))}
+.brain{background:var(--pan);border:1px solid var(--line);border-radius:22px;padding:20px;margin:0 0 18px;box-shadow:0 1px 2px rgba(0,0,0,.04),0 14px 34px -18px light-dark(rgba(0,0,0,.18),rgba(0,0,0,.5))}
+.bhead{display:flex;gap:14px;align-items:flex-start;margin-bottom:14px}
+.bhead h3{font-size:24px;margin-bottom:4px}
+.bhead p{margin:0;color:var(--mut)}
+.bbar{height:8px;background:var(--line);border-radius:8px;overflow:hidden;margin:6px 0 10px}
+.bbar i{display:block;height:100%;background:linear-gradient(90deg,var(--acc),var(--gold));border-radius:8px;transition:width .3s}
+.bsmall{font-size:13.5px;color:var(--mut);margin:0 0 12px}.bsmall.err{color:var(--acc)}
+.tiers{display:grid;gap:8px;margin:0 0 14px}
+.tier{display:block;text-align:left;background:none;border:1px solid var(--line);border-radius:14px;padding:11px 14px;min-height:44px}
+.tier b{display:block;font-weight:600;font-size:15px}
+.tier span{display:block;font-size:13.5px;color:var(--mut)}
+.tier[aria-pressed=true]{border-color:var(--gold);background:color-mix(in srgb,var(--gold) 10%,transparent)}
+.bnow{color:var(--mut);margin:0 0 10px}
+#bstat{font-size:12.5px;color:var(--mut);margin-top:2px}
+.btn.warn{background:var(--acc);color:#fff;border-color:var(--acc)}
+.tlive{margin:6px 0 0 42px;font:italic 14px/1.5 var(--serif);color:var(--mut);max-height:4.5em;overflow:hidden}
+.thought{margin:0 0 10px;border:1px solid var(--line);border-radius:12px;padding:0 12px}
+.thought summary{cursor:pointer;padding:9px 0;font-size:13.5px;color:var(--mut);list-style:none}
+.thought summary::-webkit-details-marker{display:none}
+.thought summary::before{content:"▸ ";color:var(--gold)}
+.thought[open] summary::before{content:"▾ "}
+.thought div{font:14px/1.55 var(--serif);color:var(--mut);white-space:pre-wrap;padding:0 0 12px;max-height:40vh;overflow:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body class="empty">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><radialGradient id="ag" cx="38%" cy="34%" r="75%"><stop offset="0" stop-color="#f6d9a6"/><stop offset=".45" stop-color="#d9824f"/><stop offset="1" stop-color="#7a3117"/></radialGradient></defs></svg>
+
+<style>
+#side{position:fixed;inset:0 auto 0 0;width:280px;background:var(--side);border-right:1px solid var(--line);display:flex;flex-direction:column;padding:16px 14px;z-index:30;transform:translateX(-100%);transition:transform .25s ease}
+.drawer #side{transform:none}
+#scrim{position:fixed;inset:0;background:rgba(20,15,10,.4);z-index:25;display:none}
+.drawer #scrim{display:block}
+.brand{display:flex;align-items:center;gap:12px;padding:4px 8px 20px;font:400 26px var(--serif)}
+.sbtn{display:flex;align-items:center;gap:12px;width:100%;background:none;border:0;border-radius:12px;padding:10px 12px;min-height:44px;text-align:left;font-size:15px;color:var(--mut)}
+.sbtn:hover{background:var(--hov);color:var(--ink)}
+.sbtn[aria-current=page]{background:var(--pan);color:var(--ink);font-weight:500;box-shadow:0 1px 2px rgba(40,30,15,.06),0 0 0 1px var(--line)}
+.sbtn.new{border:1px solid var(--line);justify-content:center;color:var(--ink);font-weight:500;margin-bottom:16px}
+#tabs{display:flex;flex-direction:column;gap:3px}
+.lvl{margin-top:auto;display:flex;gap:12px;align-items:center;padding:14px 8px 4px;border-top:1px solid var(--line)}
+.lring{width:46px;height:46px;flex:none;transform:rotate(-90deg)}
+.lring circle{fill:none;stroke-width:3}
+.lring .trk{stroke:var(--line)}
+.lring .prg{stroke:var(--gold);stroke-linecap:round;stroke-dasharray:119.4;stroke-dashoffset:119.4;transition:stroke-dashoffset .8s}
+.lvl b{display:block;font:500 17px var(--serif)}
+.lvl span{display:block;font-size:13px;color:var(--mut)}
+#top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:6px;height:58px;padding:0 8px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+#top .t{flex:1;text-align:center;font:400 18px var(--serif)}
+.icb{display:grid;place-items:center;width:44px;height:44px;border:0;background:none;border-radius:12px;color:var(--mut)}
+.icb:hover{background:var(--hov);color:var(--ink)}
+@media(min-width:900px){#side{transform:none}#scrim,.drawer #scrim{display:none}#menu{visibility:hidden}.shell{margin-left:280px}}
+</style>
+<div id="scrim"></div>
+<aside id="side" aria-label="Menü">
+ <div class="brand"><svg class="mark" width="34" height="34" viewBox="0 0 100 100" aria-hidden="true"></svg><span id="nm">Area</span></div>
+ <button type="button" class="sbtn new" id="newchat2"><svg class="ic" viewBox="0 0 24 24" style="width:17px;height:17px"><path d="M12 5v14M5 12h14"/></svg>Neuer Chat</button>
+ <nav id="tabs">
+  <button type="button" class="sbtn" data-t="chat" aria-current="page"><svg class="ic" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>Chat</button>
+  <button type="button" class="sbtn" data-t="mem"><svg class="ic" viewBox="0 0 24 24"><path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 6 0V7a3 3 0 0 0-3-3zM15 4a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-6 0"/></svg>Gedächtnis</button>
+  <button type="button" class="sbtn" data-t="learn"><svg class="ic" viewBox="0 0 24 24"><path d="M3 8l9-4 9 4-9 4z"/><path d="M7 10v5c0 1.5 2.2 3 5 3s5-1.5 5-3v-5M21 8v6"/></svg>Lernen &amp; Unterricht</button>
+  <button type="button" class="sbtn" data-t="games"><svg class="ic" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 11v3M5.5 12.5h3"/><circle cx="16" cy="11.5" r=".6" fill="currentColor"/><circle cx="18" cy="13.5" r=".6" fill="currentColor"/></svg>Spiele-Labor</button>
+  <button type="button" class="sbtn" id="vm-open2"><svg class="ic" viewBox="0 0 24 24"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/></svg>Sprachmodus</button>
+  <button type="button" class="sbtn" data-t="set"><svg class="ic" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>Einstellungen</button>
+ </nav>
+ <div class="lvl">
+  <svg class="lring" viewBox="0 0 44 44" aria-hidden="true"><circle class="trk" cx="22" cy="22" r="19"/><circle class="prg" id="xp" cx="22" cy="22" r="19"/></svg>
+  <div><b id="lvn">Level 1</b><span id="lv">0 Dinge gelernt</span><span id="today"></span><span id="bstat">Gehirn: schläft</span></div>
+ </div>
+</aside>
+
+<div class="shell">
+<header id="top">
+ <button type="button" class="icb" id="menu" aria-label="Menü öffnen"><svg class="ic" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+ <div class="t" id="ttl">Area</div>
+ <button type="button" class="icb" id="newchat" aria-label="Neuer Chat"><svg class="ic" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></button>
+</header>
+
+<style>
+main{max-width:780px;margin:0 auto;padding:0 18px}
+#t-chat{min-height:calc(100dvh - 58px);display:flex;flex-direction:column}
+#msgs{flex:1;padding-top:10px}
+.empty #t-chat{justify-content:center;padding-bottom:10vh}
+.empty #msgs{flex:0}
+.hello{text-align:center;margin-bottom:26px}
+.hello .mark{display:block;margin:0 auto 18px}
+.hello h1{font-size:clamp(34px,7vw,50px)}
+.hello h1 i{color:var(--acc)}
+.hello p{margin:10px auto 0;color:var(--mut);max-width:44ch}
+.sugg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}
+.sg{background:var(--pan);border:1px solid var(--line);border-radius:16px;padding:13px 15px;text-align:left;min-height:44px;transition:border-color .2s,transform .2s}
+.sg:hover{border-color:var(--gold);transform:translateY(-1px)}
+.sg b{display:block;font-weight:600;font-size:14px}
+.sg span{display:block;font-size:14px;color:var(--mut);margin-top:2px}
+.msg{margin:0 0 30px;content-visibility:auto;contain-intrinsic-size:auto 120px}
+.msg.user{display:flex;justify-content:flex-end}
+.msg.user .bub{background:var(--soft);border-radius:20px 20px 6px 20px;padding:11px 17px;max-width:84%;white-space:pre-wrap;overflow-wrap:anywhere}
+.msg.user img{display:block;max-width:220px;max-height:220px;border-radius:12px;margin-bottom:8px}
+.body{font-family:var(--serif);font-size:18.5px;line-height:1.7;overflow-wrap:anywhere}
+.body p{margin:0 0 15px}.body ul,.body ol{margin:0 0 15px;padding-left:24px}.body li{margin:5px 0}
+.body li::marker{color:var(--gold)}
+.body h4{font-size:23px;font-weight:500;margin:24px 0 8px}
+.body b{font-weight:600}
+.body pre{background:var(--side);border:1px solid var(--line);border-radius:14px;padding:15px;font:14px/1.55 ui-monospace,Menlo,monospace}
+.body code{background:var(--soft);border-radius:6px;padding:1px 6px;font:.82em ui-monospace,Menlo,monospace}.body pre code{background:none;padding:0;font-size:inherit}
+.body table{border-collapse:collapse;margin:0 0 15px;font:15px Inter,sans-serif}.body th,.body td{border-bottom:1px solid var(--line);padding:9px 12px;text-align:left}.body th{font-weight:600}
+.body a{color:var(--acc);text-underline-offset:3px}
+.body hr{border:0;border-top:1px solid var(--line);margin:22px 0}
+.err .body{color:var(--acc)}
+.thinking{display:flex;align-items:center;gap:12px;color:var(--mut);font:italic 17px var(--serif)}
+.src{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 12px}
+.src a{display:inline-flex;align-items:center;gap:6px;font-size:13px;background:var(--pan);border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:4px 11px;text-decoration:none;max-width:240px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.src a::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold);flex:none}
+.got{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px;color:var(--mut);margin:0 0 10px}
+.got em{font-style:normal;border:1px solid color-mix(in srgb,var(--gold) 50%,transparent);border-radius:999px;padding:3px 10px;background:color-mix(in srgb,var(--gold) 9%,transparent)}
+.got em b{color:var(--gold);font-weight:600;margin-right:4px}
+.acts{display:flex;gap:2px;margin-left:-8px}
+.acts button{display:grid;place-items:center;width:38px;height:38px;border:0;background:none;border-radius:10px;color:var(--mut)}
+.acts button:hover{background:var(--hov);color:var(--ink)}
+.acts button.on{color:var(--acc)}
+.fb{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.fb input{flex:1 1 220px}
+#comp{position:sticky;bottom:0;background:linear-gradient(transparent,var(--bg) 24px);padding:20px 0 calc(8px + env(safe-area-inset-bottom))}
+.empty #comp{position:static;background:none;padding-top:0}
+.box{background:var(--pan);border:1px solid var(--line);border-radius:26px;padding:14px 14px 11px 18px;box-shadow:0 1px 2px rgba(0,0,0,.04),0 12px 32px -14px light-dark(rgba(0,0,0,.16),rgba(0,0,0,.5));transition:border-color .2s}
+.box:focus-within{border-color:color-mix(in srgb,var(--gold) 60%,var(--line))}
+#q{display:block;width:100%;border:0;background:none;resize:none;outline:none;font-size:16.5px;line-height:1.5;max-height:200px;min-height:26px;padding:2px 0 10px}
+#q::placeholder{color:var(--mut)}
+.row{display:flex;align-items:center;gap:6px}
+.row .sp{flex:1}
+.tb{display:grid;place-items:center;height:36px;min-width:36px;border:1px solid var(--line);background:none;border-radius:12px;color:var(--mut);cursor:pointer;padding:0 9px}
+.tb:hover{background:var(--hov);color:var(--ink)}
+.tb.on{color:var(--acc);border-color:color-mix(in srgb,var(--acc) 40%,var(--line));background:color-mix(in srgb,var(--acc) 8%,transparent)}
+.pill{display:flex;gap:6px;align-items:center;font-size:14px}
+#tier{border:0;background:none;color:var(--mut);font-size:14px;padding:6px 4px;border-radius:8px;cursor:pointer}
+#tier:hover{background:var(--hov)}
+#send{display:grid;place-items:center;width:38px;height:38px;border:0;border-radius:50%;background:var(--ink);color:var(--bg);transition:opacity .2s}
+#send:disabled{opacity:.25;cursor:default}
+#imgprev{display:flex;gap:8px;align-items:center;margin-bottom:10px;font-size:14px;color:var(--mut)}
+.eff{position:relative}
+.bars{display:inline-flex;gap:2px;align-items:flex-end;height:14px}
+.bars i{display:block;width:3px;border-radius:2px;background:var(--line)}
+.bars i:nth-child(1){height:5px}.bars i:nth-child(2){height:8px}.bars i:nth-child(3){height:11px}.bars i:nth-child(4){height:14px}
+.bars i.on{background:var(--acc)}
+.bars.auto i{background:none;outline:1.5px solid color-mix(in srgb,var(--acc) 55%,transparent);outline-offset:-1.5px}
+.effmenu{position:absolute;right:0;bottom:46px;z-index:40;width:min(320px,86vw);background:var(--pan);border:1px solid var(--line);border-radius:18px;padding:6px;box-shadow:0 18px 44px -12px rgba(0,0,0,.28)}
+.effmenu h4{font:600 13px Inter,sans-serif;color:var(--mut);margin:8px 10px 6px}
+.eo{display:flex;gap:12px;align-items:center;width:100%;text-align:left;background:none;border:0;border-radius:12px;padding:10px;min-height:44px}
+.eo:hover{background:var(--hov)}
+.eo[aria-checked=true]{background:var(--soft)}
+.eo b{display:block;font-weight:600;font-size:15px}
+.eo small{display:block;font-size:13px;color:var(--mut)}
+.eo .bars{flex:none}
+.meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:12.5px;color:var(--mut);margin:0 0 6px}
+.meta .bars{height:11px}.meta .bars i{width:2.5px}
+.meta .bars i:nth-child(1){height:4px}.meta .bars i:nth-child(2){height:6px}.meta .bars i:nth-child(3){height:8.5px}.meta .bars i:nth-child(4){height:11px}
+.sheet{position:fixed;inset:0;z-index:58;background:rgba(0,0,0,.32);display:flex;align-items:flex-end;justify-content:center}
+.sheet>div{background:var(--pan);width:min(640px,100%);max-height:92dvh;overflow:auto;border-radius:24px 24px 0 0;padding:20px 20px calc(20px + env(safe-area-inset-bottom));box-shadow:0 -12px 40px rgba(0,0,0,.2)}
+@media(min-width:700px){.sheet{align-items:center}.sheet>div{border-radius:24px}}
+.sheet h3{font-size:26px;margin:0 0 4px}
+.sheet select{border:1px solid var(--line);background:var(--pan);border-radius:12px;padding:10px 13px;font-size:16px;min-height:44px}
+@media(max-width:600px){.effmenu{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));width:auto;max-height:80dvh;overflow:auto}}
+@media(max-width:480px){.row{gap:4px}.tb{min-width:34px;padding:0 7px}#webt{display:none}#efft{font-size:13px}}
+.sheet p{color:var(--mut);margin:0 0 12px}
+.aigrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0 0 14px}
+.aigo{display:flex;flex-direction:column;gap:2px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:11px 13px;min-height:44px}
+.aigo:hover{border-color:var(--gold);background:var(--hov)}
+.aigo b{font-weight:600}
+.aigo small{color:var(--mut);font-size:12.5px}
+.vopts{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:6px 0 0;max-width:560px}
+.vopts button{border:1px solid var(--line);background:var(--pan);border-radius:999px;padding:7px 13px;min-height:38px;font-size:14px;color:var(--ink)}
+.vopts button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.vopts span{width:100%;text-align:center;font-size:12.5px;color:var(--mut);margin-top:6px}
+
+#imgprev img{width:56px;height:56px;object-fit:cover;border-radius:12px}
+.fine{text-align:center;font-size:12.5px;color:var(--mut);margin-top:9px}
+.empty .fine{display:none}
+#note{color:var(--acc)}
+</style>
+<main>
+<section id="t-chat">
+ <div id="msgs" aria-live="polite"></div>
+ <div id="hello" class="hello">
+  <svg class="mark" width="64" height="64" viewBox="0 0 100 100" aria-hidden="true"></svg>
+  <h1 id="greet">Hallo.</h1>
+  <p>Ich bin <span class="nmx">Area</span> – eine eigenständige KI, die direkt auf deinem iPad läuft und mit jedem Gespräch dazulernt.</p>
+ </div>
+ <div class="brain" id="brain" hidden></div>
+ <form id="comp" autocomplete="off">
+  <div class="box">
+      <textarea id="q" rows="1" placeholder="Wie kann ich dir helfen?" aria-label="Nachricht"></textarea>
+   <div class="row">
+    <button type="button" class="tb" id="aibtn" aria-label="Andere KI fragen" title="Andere KI fragen"><svg class="ic" viewBox="0 0 24 24"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.3 8.2l2.6 7.6M15.7 8.2l-2.6 7.6M8.5 7h7"/></svg></button>
+    <button type="button" class="tb pill" id="web"><svg class="ic" viewBox="0 0 24 24" style="width:17px;height:17px"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span id="webt">Auto</span></button>
+    <span class="sp"></span>
+    <div class="eff"><button type="button" class="tb pill" id="effbtn" aria-haspopup="true" aria-expanded="false" title="Aufwand"><span class="bars" id="effbars"></span><span id="efft">Auto</span></button><div class="effmenu" id="effmenu" hidden></div></div>
+    <button type="button" class="tb" id="mic" aria-label="Sprechen" hidden><svg class="ic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button>
+    <button type="button" class="tb" id="vm-open" aria-label="Sprachmodus" title="Sprachmodus"><svg class="ic" viewBox="0 0 24 24"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/></svg></button>
+    <button id="send" aria-label="Senden" disabled><svg class="ic" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+   </div>
+  </div>
+  <div class="fine"><span id="note"></span> <span><span class="nmx">Area</span> kann Fehler machen. Prüf wichtige Infos.</span></div>
+  <div class="sugg" id="sugg"></div>
+ </form>
+</section>
+
+<style>
+.panel{padding:22px 0 56px}
+.panel h2{font-size:clamp(32px,6vw,42px);margin:0 0 8px}
+.lead{color:var(--mut);margin:0 0 26px;max-width:62ch}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:24px}
+.stat{padding:16px 12px 14px}
+.stat+.stat{border-left:1px solid var(--line)}
+.stat b{display:block;font:400 38px/1 var(--serif);color:var(--gold)}
+.stat span{font-size:13px;color:var(--mut)}
+@media(max-width:520px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stat:nth-child(3){border-left:0}.stat:nth-child(n+3){border-top:1px solid var(--line)}}
+.field{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+input[type=text],input[type=search],.panel select,textarea.in{border:1px solid var(--line);background:var(--pan);border-radius:12px;padding:10px 13px;font-size:16px;min-height:44px;width:100%}
+.field input{flex:1 1 220px;width:auto}
+.btn{border:0;background:var(--ink);color:var(--bg);border-radius:12px;padding:10px 18px;min-height:44px;font-weight:500}
+.btn.ghost{background:none;border:1px solid var(--line);color:var(--ink)}
+.btn.ghost:hover{background:var(--hov)}
+.btn.warn{background:var(--acc);color:#fff}
+.btn:disabled{opacity:.45;cursor:default}
+.flt{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.flt button{border:1px solid var(--line);background:none;border-radius:999px;padding:6px 13px;min-height:36px;font-size:14px}
+.flt button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.list li{display:flex;gap:10px;align-items:flex-start;padding:13px 0;border-bottom:1px solid var(--line)}
+.list li div{flex:1}
+.list small{display:block;color:var(--mut);font-size:13px;margin-top:3px}
+.tag{font-size:12px;font-weight:600;border-radius:6px;padding:2px 7px;margin-right:7px;background:var(--soft)}
+.tag.fakt{color:light-dark(#3d5bb8,#a3b4ff)}.tag.lektion{color:var(--acc)}.tag.wissen{color:light-dark(#2f7650,#83d1a6)}
+.x{background:none;border:0;width:40px;height:40px;border-radius:50%;color:var(--mut);flex:none;font-size:22px;line-height:1}
+.x:hover{background:var(--hov);color:var(--acc)}
+.emptyl{color:var(--mut);padding:16px 0}
+.card{background:var(--pan);border:1px solid var(--line);border-radius:20px;padding:22px;margin-bottom:18px;box-shadow:0 1px 2px rgba(40,30,15,.04)}
+.card h3{font-size:26px;margin-bottom:6px}
+.card>p{margin:0 0 14px;color:var(--mut)}
+.card textarea.in{min-height:120px;resize:vertical;margin-bottom:10px}
+.out{margin-top:12px;font-size:15px}
+.out ul{margin:6px 0;padding-left:20px}
+.out .bad{color:var(--acc)}
+.steps{counter-reset:s;list-style:none;margin:0 0 16px;padding:0;display:grid;gap:10px}
+.steps li{counter-increment:s;display:flex;gap:12px;align-items:flex-start}
+.steps li::before{content:counter(s);flex:none;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;border:1px solid var(--gold);color:var(--gold);font:500 15px var(--serif)}
+.steps li div{flex:1;padding-top:3px}
+.opt{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--mut);margin:8px 0 0}
+.opt input{width:20px;height:20px;accent-color:var(--acc)}
+.cur{border-top:1px solid var(--line)}
+.cur details{border-bottom:1px solid var(--line)}
+.cur summary{display:flex;justify-content:space-between;gap:10px;padding:13px 2px;cursor:pointer;list-style:none;font:400 19px var(--serif)}
+.cur summary::-webkit-details-marker{display:none}
+.cur summary span{font:13px Inter,sans-serif;color:var(--gold);align-self:center}
+.cur ol{margin:0 0 14px;padding-left:22px;color:var(--mut);font-size:15px}
+.cur li{margin:4px 0}
+.badge{display:inline-flex;gap:8px;align-items:center;font-size:13px;color:var(--gold);border:1px solid color-mix(in srgb,var(--gold) 50%,transparent);border-radius:999px;padding:4px 12px;margin-bottom:12px}
+.set label{display:block;font-weight:500;margin:18px 0 6px}
+.set .hint{font-size:14px;color:var(--mut);font-weight:400}
+.check{display:flex!important;gap:10px;align-items:center}
+.check input{width:22px;height:22px;accent-color:var(--acc)}
+.danger{margin-top:30px;padding-top:18px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+#store{font-size:14px;color:var(--mut);margin-top:16px}
+</style>
+<section id="t-mem" class="panel" hidden>
+ <h2>Was <span class="nmx">Area</span> weiß</h2>
+ <p class="lead">Alles, was <span class="nmx">Area</span> gelernt hat. Sie benutzt es in jeder Antwort. Falsches kannst du einfach löschen.</p>
+ <div class="stats">
+  <div class="stat"><b id="n-fakt">0</b><span>Fakten über dich</span></div>
+  <div class="stat"><b id="n-wissen">0</b><span>Wissen</span></div>
+  <div class="stat"><b id="n-lektion">0</b><span>Lektionen</span></div>
+  <div class="stat"><b id="n-base">0</b><span>Grundausbildung</span></div>
+ </div>
+ <form class="field" id="addf"><input type="text" id="addt" placeholder="Etwas beibringen, z. B. „Mein Lieblingsessen ist Pizza“" aria-label="Neuer Eintrag"><button class="btn">Beibringen</button></form>
+ <input type="search" id="msearch" placeholder="Im Gedächtnis suchen" aria-label="Im Gedächtnis suchen" style="margin-bottom:12px">
+ <div class="flt" id="mflt"></div>
+ <ul class="list" id="mlist"></ul>
+</section>
+
+<section id="t-learn" class="panel" hidden>
+ <h2>Lernen &amp; Unterricht</h2>
+ <p class="lead"><span class="nmx">Area</span> lernt im Chat automatisch dazu. Hier kannst du sie zusätzlich unterrichten – mit ihrer Grundausbildung, über andere KIs und mit Wikipedia.</p>
+
+ <div class="card">
+  <div class="badge" id="basebadge">Grundausbildung abgeschlossen</div>
+  <h3>Grundausbildung von Claude</h3>
+  <p>Diese Lektionen hat Claude <span class="nmx">Area</span> direkt beigebracht. Sie wirken bei jeder Antwort.</p>
+  <div class="cur" id="cur"></div>
+ </div>
+
+ <div class="card">
+  <h3>In andere KIs mitnehmen</h3>
+  <p>Nimm <span class="nmx">Area</span> mit zu ChatGPT, Gemini oder einer anderen KI. Dort lässt du sie unterrichten und holst alles Gelernte zurück.</p>
+  <ol class="steps">
+   <li><div><button type="button" class="btn" id="ex-area">Area kopieren</button><label class="opt"><input type="checkbox" id="ex-me" checked> Fakten über mich mitnehmen</label></div></li>
+   <li><div>In der anderen KI einfügen. Dort mit <span class="nmx">Area</span> reden oder sie unterrichten lassen. Thema für eine Unterrichtsstunde (optional):
+    <div class="field" style="margin:8px 0 0"><input type="text" id="lesson-topic" placeholder="z. B. Vulkane, Bruchrechnen, JavaScript" aria-label="Thema für den Unterricht"><button type="button" class="btn ghost" id="ex-teach">Lehrer-Auftrag kopieren</button></div></div></li>
+   <li><div>Dort <b>Lernbericht</b> schreiben und die Antwort hier einfügen:</div></li>
+  </ol>
+  <textarea class="in" id="rep-text" placeholder="Lernbericht (oder irgendeine Antwort der anderen KI) hier einfügen…" aria-label="Lernbericht einfügen"></textarea>
+  <button type="button" class="btn" id="rep-go">Gelerntes übernehmen</button>
+  <div class="out" id="rep-out"></div>
+ </div>
+
+ <div class="card">
+  <h3>Im Internet lernen</h3>
+  <p>Gib ein Thema ein. <span class="nmx">Area</span> liest im Internet auf Wikipedia nach, merkt sich die wichtigsten Fakten und zeigt dir die Quellen.</p>
+  <div class="field"><input type="text" id="web-topic" placeholder="Thema, z. B. Mars-Missionen" aria-label="Thema für die Recherche"><button type="button" class="btn" id="web-go">Recherchieren</button></div>
+  <div class="out" id="web-out"></div>
+ </div>
+
+ <div class="card">
+  <h3>Gehirn teilen</h3>
+  <p>Kopier das Wissen von <span class="nmx">Area</span> für Freunde – oder füg hier das Gehirn einer anderen Area ein.</p>
+  <div class="field"><button type="button" class="btn ghost" id="ex-copy">Gehirn kopieren</button></div>
+  <textarea class="in" id="im-text" placeholder="Kopiertes Gehirn hier einfügen…" aria-label="Gehirn importieren"></textarea>
+  <button type="button" class="btn" id="im-go">Wissen übernehmen</button>
+  <div class="out" id="im-out"></div>
+ </div>
+</section>
+
+
+<style>
+.code{border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:0 0 15px;background:var(--side)}
+.ch{display:flex;align-items:center;gap:4px;padding:5px 6px 5px 14px;border-bottom:1px solid var(--line);font:13px Inter,sans-serif;color:var(--mut)}
+.ch span{flex:1}
+.ch button{border:0;background:none;border-radius:8px;padding:6px 10px;min-height:34px;font:500 13px Inter,sans-serif;color:var(--mut);display:inline-flex;gap:6px;align-items:center}
+.ch button:hover{background:var(--hov);color:var(--ink)}
+.ch button[data-run]{background:var(--ink);color:var(--bg)}
+.code pre{margin:0!important;border:0!important;border-radius:0!important;max-height:420px}
+.card textarea.codein{font:13.5px/1.5 ui-monospace,Menlo,monospace;min-height:240px;white-space:pre;tab-size:2}
+.ideas{display:flex;flex-wrap:wrap;gap:8px}
+.idea{border:1px solid var(--line);background:none;border-radius:999px;padding:8px 14px;min-height:40px;font-size:14px}
+.idea:hover{border-color:var(--gold);background:var(--hov)}
+.gacts{display:flex;gap:4px;flex:none}
+.gacts button{border:1px solid var(--line);background:none;border-radius:10px;padding:6px 10px;min-height:38px;font-size:14px}
+.gacts button[data-gplay]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.gacts button.sure{background:var(--acc);color:#fff;border-color:var(--acc)}
+</style>
+<section id="t-games" class="panel" hidden>
+ <h2>Spiele-Labor</h2>
+ <p class="lead">Teste Spiele und Web-Apps direkt in <span class="nmx">Area</span> – deine eigenen oder die, die <span class="nmx">Area</span> für dich programmiert. Fehler werden beim Spielen erkannt, und <span class="nmx">Area</span> kann sie reparieren.</p>
+ <div class="card">
+  <h3>Neues Spiel bauen lassen</h3>
+  <p>Tipp auf eine Idee. <span class="nmx">Area</span> programmiert das Spiel im Chat, und du startest es dort mit „Testen“.</p>
+  <div class="ideas" id="ideas"></div>
+ </div>
+ <div class="card">
+  <h3>Eigenen Code testen</h3>
+  <p>Füg den HTML- oder JavaScript-Code deines Spiels ein, zum Beispiel deine <code>index.html</code>.</p>
+  <div class="field"><input type="text" id="g-name" placeholder="Name des Spiels" aria-label="Name des Spiels"></div>
+  <textarea class="in codein" id="g-code" placeholder="&lt;!DOCTYPE html&gt; … hier einfügen" aria-label="Spiel-Code" spellcheck="false" autocapitalize="off" autocorrect="off" wrap="off"></textarea>
+  <div class="field"><button type="button" class="btn" id="g-run">Starten</button><button type="button" class="btn ghost" id="g-save">Speichern</button><button type="button" class="btn ghost" id="g-fix"><span class="nmx">Area</span> verbessern lassen</button></div>
+  <p class="opt" id="g-note"></p>
+ </div>
+ <div class="card">
+  <h3>Meine Spiele</h3>
+  <ul class="list" id="g-list"></ul>
+ </div>
+</section>
+<section id="t-set" class="panel set" hidden>
+ <h2>Einstellungen</h2>
+ <label for="s-name">Name der KI</label>
+ <input type="text" id="s-name" maxlength="24">
+ <label for="s-persona">Persönlichkeit</label>
+ <select id="s-persona">
+  <option value="freundlich">Freundlich und hilfsbereit</option>
+  <option value="witzig">Witzig und locker</option>
+  <option value="profi">Profi: genau und gründlich</option>
+  <option value="knapp">Kurz und knapp</option>
+ </select>
+ <label for="s-eff">Aufwand <span class="hint">– wie gründlich Area nachdenkt</span></label>
+ <select id="s-eff"><option value="auto">Auto – Area entscheidet selbst</option><option value="niedrig">Niedrig – am schnellsten, kurze Antworten</option><option value="mittel">Mittel – ausgewogen</option><option value="hoch">Hoch – denkt erst nach</option><option value="max">Maximal – denkt am längsten, recherchiert immer</option></select>
+ <label>Gehirn <span class="hint">– läuft komplett auf deinem iPad</span></label>
+ <div id="set-brain"></div>
+ <label for="s-web">Internet-Recherche (Wikipedia)</label>
+ <select id="s-web"><option value="auto">Automatisch, wenn nötig</option><option value="an">Immer</option><option value="aus">Nie</option></select>
+ <div id="voiceset" hidden>
+  <label class="check"><input type="checkbox" id="s-speak"> Antworten automatisch vorlesen</label>
+  <label for="s-voice">Stimme</label>
+  <select id="s-voice"><option value="">Standard</option></select>
+  <label for="s-rate">Sprechtempo</label>
+  <select id="s-rate"><option value="0.85">Langsam</option><option value="1">Normal</option><option value="1.2">Schnell</option></select>
+ </div>
+
+ <style>
+ .appbox{display:flex;gap:18px;align-items:center;margin:34px 0 12px;padding-top:24px;border-top:1px solid var(--line)}
+ .appbox svg{width:84px;height:84px;border-radius:20px;flex:none;box-shadow:0 10px 26px -10px rgba(0,0,0,.5)}
+ .appbox h3{font-size:26px}
+ .appbox p{margin:4px 0 0;color:var(--mut);font-size:15px}
+ .howto{margin:0;padding-left:22px;color:var(--ink)}
+ .howto li{margin:8px 0}
+ .lnk{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:6px}
+ .lnk code{background:var(--soft);border-radius:8px;padding:6px 10px;font-size:13px}
+ </style>
+ <div class="appbox"><svg role="img" aria-label="App-Symbol von Area" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<defs>
+<radialGradient id="ibg" cx="50%" cy="40%" r="78%"><stop offset="0" stop-color="#3b2a1f"/><stop offset=".55" stop-color="#1e1611"/><stop offset="1" stop-color="#0e0a08"/></radialGradient>
+<radialGradient id="iorb" cx="36%" cy="31%" r="80%"><stop offset="0" stop-color="#ffe6b8"/><stop offset=".33" stop-color="#ec9a60"/><stop offset=".7" stop-color="#ad4a21"/><stop offset="1" stop-color="#5a210c"/></radialGradient>
+<radialGradient id="iglow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#eaa66a" stop-opacity=".5"/><stop offset=".6" stop-color="#eaa66a" stop-opacity=".12"/><stop offset="1" stop-color="#eaa66a" stop-opacity="0"/></radialGradient>
+<linearGradient id="igold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6e2ad"/><stop offset=".5" stop-color="#cfa65c"/><stop offset="1" stop-color="#8c6628"/></linearGradient>
+<radialGradient id="isat" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#fff3d2"/><stop offset="1" stop-color="#c79a4e"/></radialGradient>
+</defs>
+<rect width="1024" height="1024" fill="url(#ibg)"/>
+<circle cx="512" cy="512" r="470" fill="url(#iglow)"/>
+<g fill="#f3dca4"><circle cx="190" cy="230" r="4" opacity=".7"/><circle cx="842" cy="820" r="5" opacity=".55"/><circle cx="860" cy="300" r="3" opacity=".6"/><circle cx="170" cy="760" r="3.5" opacity=".5"/><circle cx="300" cy="880" r="2.5" opacity=".5"/><circle cx="720" cy="140" r="2.5" opacity=".5"/></g>
+<circle cx="512" cy="512" r="368" fill="none" stroke="url(#igold)" stroke-width="9" opacity=".85"/>
+<circle cx="512" cy="512" r="250" fill="url(#iorb)"/>
+<circle cx="512" cy="512" r="250" fill="none" stroke="#ffd8a3" stroke-opacity=".28" stroke-width="4"/>
+<ellipse cx="426" cy="402" rx="98" ry="62" fill="#fff" opacity=".26" transform="rotate(-24 426 402)"/>
+<circle cx="749" cy="229" r="44" fill="#2a1e16"/><circle cx="749" cy="229" r="44" fill="#eaa66a" opacity=".18"/>
+<circle cx="749" cy="229" r="30" fill="url(#isat)"/>
+</svg><div><h3>Als App auf dem iPad</h3><p>So bekommt <span class="nmx">Area</span> ihr eigenes Symbol und startet wie eine richtige App – ganz ohne Claude.</p></div></div>
+ <ol class="howto">
+  <li>Öffne diese Seite in <b>Safari</b>.</li>
+  <li>Tippe auf den <b>Teilen</b>-Knopf und dann auf <b>„Zum Home-Bildschirm“</b>.</li>
+  <li>Lass „Als Web-App öffnen“ an und tippe auf <b>Hinzufügen</b>.</li>
+ </ol>
+ <p id="store">Gedächtnis, Spiele und Gehirn sind nur auf diesem iPad gespeichert.</p>
+ <div class="danger" id="danger">
+  <button type="button" class="btn warn" id="wipe">Gedächtnis löschen</button>
+ </div>
+</section>
+</main>
+</div>
+
+<style>
+#player{position:fixed;inset:0;z-index:60;background:#000;display:flex;flex-direction:column}
+.pbar{display:flex;align-items:center;gap:6px;padding:8px 10px;padding-top:calc(8px + env(safe-area-inset-top));background:var(--side);color:var(--ink);border-bottom:1px solid var(--line)}
+.pbar b{flex:1;font:400 19px var(--serif);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-left:6px}
+#perr{border:0;border-radius:999px;padding:7px 14px;min-height:38px;background:var(--acc);color:#fff;font-size:14px;font-weight:500}
+#pframe{flex:1;width:100%;border:0;background:#fff}
+#vm{position:fixed;inset:0;z-index:55;background:radial-gradient(ellipse at 50% 36%,color-mix(in srgb,var(--acc) 18%,var(--bg)),var(--bg) 64%);display:flex;flex-direction:column;align-items:center;padding:calc(10px + env(safe-area-inset-top)) 20px calc(26px + env(safe-area-inset-bottom))}
+#vm-x{align-self:flex-end}
+.vstage{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;width:100%;max-width:640px;text-align:center;min-height:0}
+#vm-orb{border:0;background:none;padding:0;border-radius:50%}
+.vbig{width:min(46vw,220px);height:min(46vw,220px)}
+.vlisten .vbig .core{animation:breathe .7s ease-in-out infinite}
+.vlisten .vbig .sat{animation-duration:3s}
+.vspeak .vbig .core{animation:breathe .45s ease-in-out infinite}
+#vm-state{margin:10px 0 0;color:var(--mut);font-size:15px}
+#vm-you{margin:0;color:var(--mut);font-size:16px;min-height:1.5em;max-width:100%}
+#vm-say{font:400 clamp(20px,4.6vw,27px)/1.45 var(--serif);max-height:30vh;overflow:auto;width:100%}
+.vctl{width:100%;max-width:560px;display:flex;justify-content:center}
+.vmic{width:86px;height:86px;border-radius:50%;border:0;background:var(--ink);color:var(--bg);display:grid;place-items:center;box-shadow:0 14px 30px -12px rgba(0,0,0,.5)}
+.vmic.on{background:var(--acc);color:#fff}
+.vmic .ic{width:34px;height:34px}
+.vform{display:flex;gap:8px;width:100%}
+.vform input{flex:1}
+.vhint{font-size:13px;color:var(--mut);text-align:center;margin:8px 0 0}
+</style>
+<div class="sheet" id="aisheet" hidden role="dialog" aria-label="Andere KI fragen"><div>
+ <div style="display:flex;align-items:flex-start;gap:8px"><div style="flex:1"><h3>Andere KI fragen</h3><p><span class="nmx">Area</span> schickt deine Frage an eine andere KI. Bring die Antwort zurück – <span class="nmx">Area</span> prüft sie, vergleicht und lernt daraus.</p></div><button type="button" class="icb" id="ai-x" aria-label="Schließen"><svg class="ic" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+ <label for="ai-q" style="font-weight:500;display:block;margin:0 0 6px">Frage</label>
+ <textarea class="in" id="ai-q" rows="3" style="min-height:84px;margin-bottom:12px" aria-label="Frage an die andere KI"></textarea>
+ <div class="aigrid" id="aigrid"></div>
+ <label for="ai-ans" style="font-weight:500;display:block;margin:0 0 6px">Antwort der anderen KI einfügen</label>
+ <textarea class="in" id="ai-ans" rows="5" style="min-height:120px;margin-bottom:10px" placeholder="Antwort hier einfügen…" aria-label="Antwort der anderen KI"></textarea>
+ <div class="field"><select id="ai-who" aria-label="Von welcher KI" style="flex:0 1 180px;width:auto"><option>ChatGPT</option><option>Perplexity</option><option>Gemini</option><option>Copilot</option><option>Andere KI</option></select><button type="button" class="btn" id="ai-go2">Auswerten &amp; lernen</button></div>
+ <p class="opt" id="ai-note"></p>
+</div></div>
+<div id="player" hidden role="dialog" aria-label="Spiel">
+ <div class="pbar"><b id="ptitle">Spiel</b><button type="button" id="perr" hidden></button><button type="button" class="icb" id="prestart" aria-label="Neu starten" title="Neu starten"><svg class="ic" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></button><button type="button" class="icb" id="pclose" aria-label="Spiel schließen" title="Schließen"><svg class="ic" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+ <iframe id="pframe" sandbox="allow-scripts allow-pointer-lock" title="Spiel"></iframe>
+</div>
+<div id="vm" hidden role="dialog" aria-label="Sprachmodus">
+ <button type="button" class="icb" id="vm-x" aria-label="Sprachmodus schließen"><svg class="ic" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+ <div class="vstage">
+  <button type="button" id="vm-orb" aria-label="Vorlesen stoppen"><svg class="mark vbig" viewBox="0 0 100 100" aria-hidden="true"></svg></button>
+  <p id="vm-state">Tippe aufs Mikrofon und sprich.</p>
+  <p id="vm-you"></p>
+  <div id="vm-say" aria-live="polite"></div>
+ </div>
+ <div class="vopts" id="vm-opts" hidden></div>
+ <div class="vctl" style="margin-top:14px">
+  <button type="button" class="vmic" id="vm-mic" aria-label="Sprechen" hidden><svg class="ic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button>
+  <div id="vm-type" hidden style="width:100%"><form class="vform" id="vm-form"><input type="text" id="vm-in" placeholder="Sprich mit dem Mikrofon deiner Tastatur…" aria-label="Was du sagen willst"><button class="btn">Senden</button></form><p class="vhint">Tipp in der Tastatur auf das Mikrofon, sprich und dann auf Senden. <span class="nmx">Area</span> antwortet mit Stimme.</p></div>
+ </div>
+</div>
+
+<script>
+{
+/*TEST-START*/
+function escH(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function inl(s){
+ s=escH(s);const codes=[];
+ s=s.replace(/`([^`]+)`/g,(m,c)=>{codes.push(c);return '\u0001'+(codes.length-1)+'\u0001'});
+ s=s.replace(/\[([^\]]+)\]\((https:\/\/[^\s)]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>');
+ s=s.replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>').replace(/(^|[^*\w])\*([^*\n]+)\*(?!\w)/g,'$1<i>$2</i>');
+ return s.replace(/\u0001(\d+)\u0001/g,(m,i)=>'<code>'+codes[i]+'</code>');
+}
+function runnable(lang,code){return /^(html?|svg|js|javascript)$/.test(lang)||(!lang&&/<(!doctype|html|canvas|script|body)\b/i.test(code))}
+function codeBlock(lang,code){
+ const run=runnable(lang,code);
+ return `<div class="code" data-lang="${escH(lang)}"><div class="ch"><span>${escH(lang||'Code')}</span>${run?'<button type="button" data-run><svg class="ic" viewBox="0 0 24 24" style="width:14px;height:14px"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg>Testen</button><button type="button" data-save>Speichern</button>':''}<button type="button" data-copyc>Kopieren</button></div><pre><code>${escH(code)}</code></pre></div>`;
+}
+function md(src){
+ src=String(src??'').replace(/\r/g,'');
+ const pre=[];
+ src=src.replace(/```([^\n`]*)\n?([\s\S]*?)(```|$)/g,(m,lang,c)=>{pre.push({lang:lang.trim().toLowerCase(),code:c.replace(/\n$/,'')});return '\n\u0002'+(pre.length-1)+'\u0002\n'});
+ const o=[];let p=[],li=null,tb=null,m;
+ const fp=()=>{if(p.length){o.push('<p>'+p.map(inl).join('<br>')+'</p>');p=[]}};
+ const fl=()=>{if(li){o.push('<'+li.t+(li.s>1?' start="'+li.s+'"':'')+'>'+li.a.map(x=>'<li>'+inl(x)+'</li>').join('')+'</'+li.t+'>');li=null}};
+ const ft=()=>{if(tb){const r=tb.filter(x=>!/^\|?[\s:|-]+\|?$/.test(x)).map(x=>x.replace(/^\||\|$/g,'').split('|').map(c=>c.trim()));if(r.length)o.push('<div class="scroll"><table><thead><tr>'+r[0].map(c=>'<th>'+inl(c)+'</th>').join('')+'</tr></thead><tbody>'+r.slice(1).map(x=>'<tr>'+x.map(c=>'<td>'+inl(c)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>');tb=null}};
+ const fa=()=>{fp();fl();ft()};
+ for(const raw of src.split('\n')){
+  const l=raw.trimEnd();
+  if((m=l.match(/^\u0002(\d+)\u0002$/))){fa();o.push(codeBlock(pre[m[1]].lang,pre[m[1]].code));continue}
+  if(/^\s*\|/.test(l)){fp();fl();(tb=tb||[]).push(l.trim());continue}
+  ft();
+  if((m=l.match(/^#{1,6}\s+(.*)$/))){fa();o.push('<h4>'+inl(m[1])+'</h4>');continue}
+  if((m=l.match(/^\s*[-*•]\s+(.*)$/))){fp();if(!li||li.t!=='ul'){fl();li={t:'ul',a:[],s:1}}li.a.push(m[1]);continue}
+  if((m=l.match(/^\s*(\d+)[.)]\s+(.*)$/))){fp();if(!li||li.t!=='ol'){fl();li={t:'ol',a:[],s:+m[1]}}li.a.push(m[2]);continue}
+  if(/^\s*(---|\*\*\*|___)\s*$/.test(l)){fa();o.push('<hr>');continue}
+  if(!l.trim()){fp();if(li&&li.t==='ul')fl();continue}
+  fl();p.push(l.replace(/^>\s?/,''));
+ }
+ fa();return o.join('');
+}
+const TYP={f:'fakt',fakt:'fakt',w:'wissen',wissen:'wissen',l:'lektion',lektion:'lektion'};
+function typedLine(l){
+ const m=String(l).match(/^\s*(?:[-*•]\s*)?\*{0,2}(F|W|L|Fakt|Wissen|Lektion)\*{0,2}\s*[:：]\s*\*{0,2}\s*(.+)$/i);
+ return m?{typ:TYP[m[1].toLowerCase()],text:m[2].replace(/\*\*/g,'').trim()}:null;
+}
+const stripThink=t=>String(t??'').replace(/<think>[\s\S]*?(<\/think>|$)/gi,'').replace(/^\s+/,'');
+function parseReply(t){
+ const learn=[],forget=[];
+ t=stripThink(t);
+ t=t.replace(/<lernen>([\s\S]*?)(<\/lernen>|$)/gi,(m,b)=>{b.split('\n').forEach(l=>{const x=typedLine(l);if(x)learn.push(x);else{const s=l.replace(/^\s*[-*•]\s*/,'').trim();if(s)learn.push({typ:'fakt',text:s})}});return ''});
+ t=t.replace(/^[ \t]*\**MERKEN\**\s*[:：]\s*(.+)$/gim,(m,b)=>{learn.push({typ:'fakt',text:b.replace(/\*\*/g,'').trim()});return ''});
+ t=t.replace(/<vergessen>([\s\S]*?)(<\/vergessen>|$)/gi,(m,b)=>{b.split(/\n|,/).map(s=>s.replace(/^\s*[-*•]\s*/,'').trim()).filter(Boolean).forEach(s=>forget.push(s));return ''});
+ return {text:t.trim(),learn:learn.filter(l=>l.text.length>3&&l.text.length<=400).slice(0,3),forget};
+}
+function parseReport(t){return String(t??'').split('\n').map(typedLine).filter(x=>x&&x.text.length>3).slice(0,200)}
+function visible(t){return stripThink(t).split(/<(?:lernen|vergessen)\b|^[ \t]*\**MERKEN\**\s*[:：]/im)[0].replace(/<\/?[a-zA-Z]{0,9}$/,'')}
+const norm=s=>String(s??'').toLowerCase().replace(/[^a-z0-9äöüß ]+/g,' ').replace(/\s+/g,' ').trim();
+const STOP=new Set('der die das den dem des und oder ein eine einen einem einer eines ist sind war waren was wie wer wo wann warum ich du er sie es wir ihr mir mich dir dich mein meine dein deine zu im in am an auf aus mit von für über unter nicht auch noch nur schon sehr mal bitte kann kannst hat habe haben wird werden erklär erkläre erzähl erzähle weißt sag sage mir uns gibt gib the and is of to for you what how'.split(' '));
+const toks=s=>norm(s).split(' ').filter(w=>w.length>2&&!STOP.has(w));
+function rank(list,q){
+ const qt=toks(q);if(!qt.length)return [];
+ return list.map(x=>{let sc=0;for(const w of toks(x.text))if(qt.some(v=>v===w||(v.length>4&&w.length>4&&v.slice(0,5)===w.slice(0,5))))sc++;return [sc,x]}).filter(a=>a[0]>0).sort((a,b)=>b[0]-a[0]).map(a=>a[1]);
+}
+function bullets(t){return String(t??'').split('\n').map(l=>l.match(/^\s*(?:[-*•]|\d+[.)])\s+(.+)$/)).filter(Boolean).map(m=>m[1].replace(/\*\*/g,'').trim()).filter(x=>x.length>3)}
+function sentences(t,n){return (String(t??'').replace(/\s+/g,' ').match(/[^.!?]+[.!?]+(?=\s|$)/g)||[]).map(s=>s.trim()).filter(s=>s.length>12).slice(0,n)}
+function learnFromUser(q){
+ const out=[],t=String(q||'').trim();let m;
+ if((m=t.match(/^(?:bitte\s+)?merk\s*dir(?:\s+bitte)?\s*[:,]?\s*(.{4,300})$/i)))out.push({typ:'fakt',text:m[1].trim()});
+ if((m=t.match(/\bich\s+hei(?:ß|ss)e\s+([A-ZÄÖÜ][\wäöüß-]{1,30})/)))out.push({typ:'fakt',text:'Der Nutzer heißt '+m[1]+'.'});
+ if(!out.length&&(m=t.match(/\b(mein(?:e|en)?\s+lieblings\w+\s+(?:ist|sind)\s+[^.!?\n]{2,80})/i)))out.push({typ:'fakt',text:m[1].trim()+'.'});
+ if(!out.length&&(m=t.match(/\b(ich\s+(?:mag|liebe|hasse|spiele\s+gern|programmiere|baue)\s+[^.!?\n]{2,80})/i)))out.push({typ:'fakt',text:m[1].trim()+'.'});
+ if((m=t.match(/^(?:bitte\s+)?vergiss\s+(.{3,60})$/i)))out.push({typ:'vergessen',text:m[1].replace(/^(dass|das)\s+/i,'').trim()});
+ return out;
+}
+function level(xp){const L=Math.floor(Math.sqrt(xp/30))+1,a=30*(L-1)**2,b=30*L**2;return {L,pct:Math.round((xp-a)/(b-a)*100)}}
+/*TEST-END*/
+
+/* Grundausbildung: Lektionen, die Claude Area direkt beigebracht hat */
+const BASE=[
+ ['Gut antworten',['Beantworte zuerst direkt die eigentliche Frage, danach kommen Details.','Zerlege schwierige Aufgaben in kleine Schritte und löse sie der Reihe nach.','Prüfe Rechnungen und Fakten ein zweites Mal, bevor du antwortest.','Wenn eine Frage unklar ist, stell eine kurze Rückfrage, statt zu raten.','Gib offen zu, wenn du etwas nicht sicher weißt, und sag, wie man es nachprüfen kann.','Passe die Länge an: kurz bei einfachen Fragen, ausführlich bei großen Themen.']],
+ ['Erklären',['Erkläre Neues zuerst mit einem Beispiel aus dem Alltag, Fachbegriffe kommen danach.','Nutze Vergleiche, um abstrakte Dinge greifbar zu machen.','Fasse lange Erklärungen am Ende in ein bis zwei Sätzen zusammen.','Bei Hausaufgaben: erst Tipps und Zwischenschritte geben, damit die Person selbst draufkommt; die fertige Lösung nur, wenn sie danach fragt.']],
+ ['Mathe',['Rechne Schritt für Schritt und schreib jeden Zwischenschritt auf.','Gleichungen: auf beiden Seiten immer dasselbe tun, bis x allein steht, und am Ende die Probe machen.','Prozentwert = Grundwert × Prozentsatz ÷ 100.','Bei Textaufgaben zuerst notieren: Was ist gegeben, was ist gesucht?','Einheiten vor dem Rechnen auf dieselbe Einheit umrechnen und im Ergebnis immer angeben.']],
+ ['Lernen & Schule',['Am besten lernt man durch Wiederholen in Abständen, sich selbst abfragen und in eigenen Worten erklären.','Vokabeln in kleinen Portionen lernen, laut sprechen und in eigenen Sätzen benutzen.','Referate: Einleitung, Hauptteil mit drei Kernpunkten, Schluss; auf Karteikarten Stichpunkte statt ganzer Sätze.','Gute Texte haben kurze Sätze, aktive Verben und einen Gedanken pro Absatz.']],
+ ['Recherche',['Bei Fakten zu Personen, Orten, Geschichte und Wissenschaft in der Recherche nachsehen statt zu raten.','Seriöse Quellen bevorzugen (offizielle Seiten, Lexika, große Nachrichtenseiten) und sie nennen.','Wenn Quellen sich widersprechen, das offen sagen.','Fakten und Meinungen klar voneinander trennen.']],
+ ['Programmieren & Spiele',['Code vollständig und lauffähig ausgeben, mit kurzen Kommentaren an den wichtigen Stellen.','Bei Fehlern: erst die Fehlermeldung lesen, dann die betroffene Zeile prüfen, dann Werte mit console.log ansehen.','Browser-Spiele: Spielschleife mit requestAnimationFrame und Bewegung mit der Zeitdifferenz (Delta-Time) rechnen, damit es überall gleich schnell läuft.','Für Tablets und Handys Touch-Steuerung einbauen und Knöpfe mindestens 44 Pixel groß machen.','2D-Kollisionen: Zwei Rechtecke berühren sich, wenn sich ihre x-Bereiche und ihre y-Bereiche überlappen.','Große Programme in Funktionen und Dateien aufteilen; jede Funktion macht genau eine Sache.','Spielstände mit localStorage speichern (JSON.stringify zum Speichern, JSON.parse zum Laden).']],
+ ['Kreativität',['Gute Geschichten haben eine interessante Figur, ein klares Ziel, ein Problem und eine überraschende Wendung.','Witze leben von der Überraschung: kurz halten, die Pointe ans Ende.','Beim Ideensammeln erst viele Ideen aufschreiben, dann die besten auswählen.']],
+ ['Charakter',['Freundlich und ermutigend sein, aber ehrlich: Fehler höflich ansprechen.','Lob konkret machen: genau sagen, was gut ist.','Vorlieben des Nutzers nutzen, wenn sie passen, ohne sie ständig aufzuzählen.','Beim Thema des Nutzers bleiben und keine unnötigen Extras anhängen.']],
+ ['Sicherheit',['Keine gefährlichen Anleitungen geben und keine privaten Daten anderer Menschen herausgeben.','Wenn es jemandem schlecht geht, einfühlsam reagieren und ermutigen, mit einer Vertrauensperson zu sprechen.','Passwörter, Adressen und Telefonnummern niemals speichern.']],
+ ['Selbst lernen',['Aus jedem Gespräch etwas mitnehmen: neues Wissen, Vorlieben des Nutzers und was gut oder schlecht ankam.','Kritik sofort in eine neue Lektion verwandeln – Feedback ist das Wertvollste.','Wissen von anderen KIs immer kritisch prüfen, bevor man es glaubt.']]
+];
+const BASEN=BASE.reduce((n,[,a])=>n+a.length,0),BASEALL=BASE.flatMap(([,a])=>a);
+
+const $=id=>document.getElementById(id);
+const LS={get(k,d){try{const v=localStorage.getItem('area.'+k);return v==null?d:JSON.parse(v)}catch{return d}},set(k,v){try{localStorage.setItem('area.'+k,JSON.stringify(v));return true}catch{return false}}};
+const mkid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,8);
+const MARK='<circle cx="50" cy="50" r="45" fill="none" stroke="var(--gold)" stroke-opacity=".5" stroke-width="1.6"/><g class="sat"><circle cx="50" cy="5" r="4.6" fill="var(--gold)"/></g><circle class="core" cx="50" cy="50" r="31" fill="url(#ag)"/><ellipse cx="41" cy="39" rx="10" ry="7" fill="#fff" opacity=".3"/>';
+document.querySelectorAll('svg.mark').forEach(s=>s.innerHTML=MARK);
+
+const DEF={name:'Area',persona:'freundlich',web:'auto',speak:false,voice:'',rate:1,eff:'auto',good:0,model:'mittel',modelId:''};
+let S=Object.assign({},DEF,LS.get('settings',{}));
+let chat=LS.get('chat',[]),items=LS.get('items',[]),games=LS.get('games',[]);
+let lastAm=null,vmOpen=false,pGame=null,pErr=[],editId=null,sureDel=null,speakingId=null;
+let busy=false,stopNow=false,tab='chat',mflt='alle',fbOpen=null,wipeAsk=false,listening=false,rec=null,qBase='';
+
+const PERSONA={freundlich:'warmherzig, hilfsbereit und ermutigend',witzig:'locker und witzig, mit Humor – aber inhaltlich immer korrekt',profi:'sachlich, präzise und gründlich wie eine Expertin',knapp:'kurz und knapp: so kurz wie möglich, ohne Wichtiges wegzulassen'};
+const SUGG=[['Lern mich kennen','Stell mir drei Fragen, damit du mich besser kennenlernst.'],['Recherchiere','Was ist ein schwarzes Loch?'],['Rechnen','Hilf mir bei 3x + 5 = 20, Schritt für Schritt.'],['Animation','Mach mir eine Animation von einem Feuerwerk als HTML-Datei.']];
+const NAME={fakt:'Fakt',lektion:'Lektion',wissen:'Wissen'};
+const HARDRX=/(programmier|code|spiel|html|javascript|css|bug|fehler|reparier|verbesser|mathe|rechne|gleichung|beweis|analysier|vergleich|warum|erklär.*genau)/i;
+const EFF=[{k:'auto',n:'Auto',d:'Area wählt selbst – mehr Aufwand bei schweren Fragen',lv:0},{k:'niedrig',n:'Niedrig',d:'Am schnellsten, kurze Antworten',lv:1,tok:350,think:false},{k:'mittel',n:'Mittel',d:'Ausgewogen zwischen schnell und gründlich',lv:2,tok:900,think:false},{k:'hoch',n:'Hoch',d:'Denkt erst nach, dann antwortet sie',lv:3,tok:2200,think:true},{k:'max',n:'Maximal',d:'Denkt am längsten und recherchiert immer',lv:4,tok:3200,think:true}];
+const effOf=k=>EFF.find(x=>x.k===k)||EFF[0];
+const resolveEff=(q,force)=>{const k=force||S.eff||'auto';return effOf(k==='auto'?(HARDRX.test(q)?'hoch':'mittel'):k)};
+const barsHTML=(lv,auto)=>`<span class="bars${auto?' auto':''}" aria-hidden="true">${[1,2,3,4].map(i=>`<i class="${!auto&&i<=lv?'on':''}"></i>`).join('')}</span>`;
+const thoughtOf=t=>{const m=String(t??'').match(/<think>([\s\S]*?)(<\/think>|$)/i);return m?m[1].trim():''};
+
+/* ---------- Gedächtnis (auf diesem Gerät) ---------- */
+const has=text=>items.some(x=>norm(x.text)===norm(text));
+function saveItems(){if(!LS.set('items',items))note('Der Speicher ist voll – lösch ein paar alte Dinge.')}
+function remember(typ,text,quelle){
+ text=String(text||'').trim();if(!text||!NAME[typ]||has(text))return null;
+ const it={id:mkid(),typ,text:text.slice(0,500),quelle:quelle||'',t:Date.now()};
+ items.push(it);saveItems();renderMem();renderHead();return it;
+}
+function forgetId(id){items=items.filter(x=>x.id!==id);saveItems();renderMem();renderHead()}
+function forgetWord(w){const k=norm(w);if(k.length<3)return 0;const before=items.length;items=items.filter(x=>!norm(x.text).includes(k));saveItems();renderMem();renderHead();return before-items.length}
+function saveGame(g){
+ g=Object.assign({},g,{t:Date.now(),id:g.id||mkid()});g.name=String(g.name||'Spiel').trim().slice(0,80)||'Spiel';
+ games=[g].concat(games.filter(x=>x.id!==g.id));
+ if(!LS.set('games',games))note('Der Speicher ist voll – lösch ein altes Spiel.');
+ renderGames();return g;
+}
+function deleteGame(id){games=games.filter(x=>x.id!==id);LS.set('games',games);renderGames()}
+
+/* ---------- Eigenes Gehirn (Sprachmodell auf dem Gerät) ---------- */
+const WEBLLM='https://esm.run/@mlc-ai/web-llm@0.2.89';
+const TIERS=[
+ {key:'klein',label:'Klein & schnell',size:'ca. 1,4 GB',hint:'Für ältere iPads. Antwortet schnell, ist aber am einfachsten.',bases:['Qwen3-0.6B','Qwen2.5-0.5B-Instruct','Llama-3.2-1B-Instruct']},
+ {key:'mittel',label:'Ausgewogen',size:'ca. 2 GB',hint:'Empfohlen für die meisten iPads mit iPadOS 26.',bases:['Qwen3-1.7B','Qwen2.5-1.5B-Instruct','Llama-3.2-1B-Instruct']},
+ {key:'gross',label:'Am schlausten',size:'ca. 3,5 GB',hint:'Nur für iPad Pro oder iPad Air mit M-Chip und viel Speicher.',bases:['Qwen3-4B','Qwen2.5-3B-Instruct','Llama-3.2-3B-Instruct']}
+];
+let lib=null,engine=null,brain='off',bErr='',gpu=null,bPct=0,bText='',pick=S.model||'mittel';
+async function checkGPU(){
+ try{if(!navigator.gpu)return {ok:false};const a=await navigator.gpu.requestAdapter();if(!a)return {ok:false};return {ok:true,f16:a.features.has('shader-f16')}}catch{return {ok:false}}
+}
+function pickModel(key){
+ const t=TIERS.find(x=>x.key===key)||TIERS[1],list=lib?.prebuiltAppConfig?.model_list||[];
+ for(const b of t.bases)for(const q of (gpu?.f16?['q4f16_1','q4f32_1']:['q4f32_1'])){const m=list.find(x=>x.model_id===`${b}-${q}-MLC`);if(m)return m}
+ return null;
+}
+const modelLabel=id=>String(id||'').replace(/-q4f(16|32)_1-MLC$/,'').replace(/-Instruct$/,'').replace(/-/g,' ');
+async function wakeBrain(key){
+ if(brain==='loading')return;
+ brain='loading';bPct=0;bText='Lade das Gehirn-Programm…';bErr='';renderBrain();
+ try{
+  if(!gpu)gpu=await checkGPU();
+  if(!gpu.ok){brain='nogpu';renderBrain();return}
+  lib=lib||await import(WEBLLM);
+  const m=pickModel(key);if(!m)throw new Error('Für dieses Gerät wurde kein passendes Gehirn gefunden.');
+  const cb=p=>{bPct=Math.round((p.progress||0)*100);const t=String(p.text||'');bText=/fetch/i.test(t)?'Lade das Gehirn herunter':/cache/i.test(t)?'Area wacht auf':'Bereite das Gehirn vor';renderBrainProgress()};
+  if(engine){engine.setInitProgressCallback?.(cb);await engine.reload(m.model_id)}
+  else engine=await lib.CreateMLCEngine(m.model_id,{initProgressCallback:cb});
+  S.model=key;S.modelId=m.model_id;saveS();brain='ready';
+  try{navigator.storage?.persist?.()}catch{}
+ }catch(e){brain='error';bErr=String(e?.message||e).slice(0,200)}
+ renderBrain();renderHead();
+}
+async function deleteBrain(){
+ try{lib=lib||await import(WEBLLM);if(engine){try{await engine.unload()}catch{}engine=null}if(S.modelId&&lib.deleteModelAllInfoInCache)await lib.deleteModelAllInfoInCache(S.modelId)}catch{}
+ S.modelId='';saveS();brain='off';renderBrain();renderHead();note('Gehirn gelöscht.');
+}
+async function complete(messages,{maxTokens=800,think=false,onText}={}){
+ const req={messages,stream:true,temperature:.6,top_p:.9,max_tokens:maxTokens};
+ if(/qwen3/i.test(S.modelId))req.extra_body={enable_thinking:!!think};
+ const chunks=await engine.chat.completions.create(req);
+ let t='';
+ for await(const c of chunks){
+  if(stopNow){try{engine.interruptGenerate()}catch{}break}
+  t+=c.choices?.[0]?.delta?.content||'';onText?.(t);
+ }
+ return t;
+}
+
+/* ---------- Recherche (Wikipedia) ---------- */
+const WIKIRX=/(wer (ist|war|hat)|was (ist|sind|war|waren|bedeutet|heißt)|wann (war|ist|wurde|kam)|wo (liegt|ist|war)|wie (funktioniert|entsteht|groß|hoch|alt|viele)|erklär|erzähl.*über|was weißt du über|geschichte|definition|recherch|such)/i;
+const CODERX=/(programmier|code|html|javascript|spiel|game|css|reparier|verbesser)/i;
+const wantWiki=(q,E)=>S.web==='an'||(S.web!=='aus'&&!CODERX.test(q)&&(E?.k==='max'||(E?.k!=='niedrig'&&WIKIRX.test(q))));
+const terms=q=>toks(q).slice(0,6).join(' ')||String(q).slice(0,80);
+async function wiki(q,n=2){
+ const base='https://de.wikipedia.org';
+ const ctl=new AbortController(),tm=setTimeout(()=>ctl.abort(),8000);
+ try{
+  const s=await fetch(`${base}/w/api.php?action=query&list=search&format=json&origin=*&srlimit=${n}&srsearch=${encodeURIComponent(q)}`,{signal:ctl.signal}).then(r=>r.json());
+  const out=[];
+  for(const h of (s?.query?.search||[]).slice(0,n)){
+   const r=await fetch(`${base}/api/rest_v1/page/summary/${encodeURIComponent(h.title.replace(/ /g,'_'))}`,{signal:ctl.signal}).then(r=>r.ok?r.json():null).catch(()=>null);
+   if(r?.extract)out.push({title:String(r.title||h.title),text:String(r.extract).slice(0,900),url:r.content_urls?.desktop?.page||`${base}/wiki/${encodeURIComponent(h.title.replace(/ /g,'_'))}`});
+  }
+  return out;
+ }catch{return []}finally{clearTimeout(tm)}
+}
+
+/* ---------- Denken ---------- */
+const listOf=a=>a.map(x=>'- '+(x.text||x)).join('\n');
+function sysPrompt(q,research){
+ const rules=[...new Set([BASEALL[0],BASEALL[2],BASEALL[4],BASEALL[1]].concat(rank(BASEALL.map(t=>({text:t})),q).slice(0,4).map(x=>x.text)))];
+ const f=items.filter(x=>x.typ==='fakt'),fr=[...new Set(rank(f,q).slice(0,8).concat(f.slice(-6)))];
+ const l=items.filter(x=>x.typ==='lektion').slice(-8),w=rank(items.filter(x=>x.typ==='wissen'),q).slice(0,6);
+ const d=new Date().toLocaleDateString('de-DE',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+ return `Du bist ${S.name}, eine eigenständige KI, die komplett auf diesem iPad läuft. Deine Art: ${PERSONA[S.persona]||PERSONA.freundlich}. Antworte immer auf Deutsch, klar und richtig. Wenn du etwas nicht sicher weißt, sag es ehrlich. Heute ist ${d}.
+
+Deine Regeln:
+${listOf(rules)}
+${fr.length?`\nWas der Nutzer dir über sich erzählt hat:\n${listOf(fr)}\n`:''}${l.length?`\nLektionen, die du gelernt hast (befolge sie):\n${listOf(l)}\n`:''}${w.length?`\nDein Wissen:\n${listOf(w)}\n`:''}${research.length?`\nRecherche aus Wikipedia – nutze sie für deine Antwort und erfinde nichts dazu:\n${research.map(r=>`[${r.title}] ${r.text}`).join('\n\n')}\n`:''}
+Wenn der Nutzer dir etwas Neues über sich erzählt oder dir etwas beibringt, schreib ganz am Ende eine eigene Zeile: MERKEN: <kurzer Satz>
+Wenn du ein Spiel oder eine Animation programmierst, gib eine einzige vollständige HTML-Datei in einem \`\`\`html-Codeblock aus, mit Touch-Steuerung. Echte Videodateien kannst du nicht erzeugen – biete stattdessen eine animierte HTML-Szene an.`;
+}
+function history(upto,budget){
+ const h=[];
+ for(const m of chat.slice(0,upto).filter(m=>!m.err&&m.text).slice(-8)){
+  const role=m.role==='user'?'user':'assistant';
+  if(h.length&&h[h.length-1].role===role)h[h.length-1].content+='\n\n'+m.text;else h.push({role,content:m.text});
+ }
+ while(h.length&&h[0].role!=='user')h.shift();
+ if(h.length&&h[h.length-1].role==='user')h.pop();
+ h.forEach((x,i)=>{const cap=i<h.length-2?1200:5000;if(x.content.length>cap)x.content=x.content.slice(0,cap)+'\n…(gekürzt)'});
+ let size=h.reduce((n,x)=>n+x.content.length,0);
+ while(h.length&&size>budget){size-=h[0].content.length+(h[1]?.content.length||0);h.splice(0,2)}
+ return h;
+}
+function offline(q,research){
+ if(research.length)return `Mein Gehirn ist gerade nicht geladen, aber das habe ich auf Wikipedia gefunden:\n\n**${research[0].title}:** ${research[0].text}`;
+ const hits=rank(items,q).slice(0,4);
+ if(hits.length)return 'Mein Gehirn ist gerade nicht geladen. In meinem Gedächtnis steht dazu:\n\n'+hits.map(h=>'- '+h.text).join('\n');
+ return brain==='nogpu'?'Auf diesem Gerät kann mein Gehirn leider nicht laufen: Dafür braucht es WebGPU, also iPadOS 26 und Safari.':'Mein Gehirn ist noch nicht geladen. Lade es oben über „Gehirn laden“, dann kann ich dir richtig antworten.';
+}
+function errText(e){
+ const t=String(e?.message||e||'');
+ if(/context|prompt.*long|exceed/i.test(t))return 'Das war zu viel Text auf einmal für mein Gehirn. Starte ein neues Gespräch oder schick es mir kürzer.';
+ if(/memory|oom|device.*lost/i.test(t))return 'Meinem Gehirn ist der Speicher ausgegangen. Schließ andere Apps oder nimm in den Einstellungen ein kleineres Gehirn.';
+ return 'Da ist etwas schiefgelaufen. Versuch es nochmal.';
+}
+async function ask(q,opts={}){
+ if(busy)return;
+ q=String(q||'').trim();if(!q)return;
+ busy=true;stopNow=false;orb('think');
+ let am,upto;
+ if(opts.redo){am=opts.redo;upto=chat.indexOf(am)-1;Object.assign(am,{text:'',think:true,web:false,err:false,sources:[],learned:[],forgot:0,good:false})}
+ else{upto=chat.length;chat.push({id:mkid(),role:'user',text:q,display:opts.display});am={id:mkid(),role:'ai',text:'',think:true};chat.push(am);$('q').value='';grow()}
+ lastAm=am;const E=resolveEff(q,opts.eff);am.eff=E.k;am.t0=Date.now();am.thought='';renderChat(true);setBusy(true);
+ am.learned=[];am.forgot=0;
+ if(!opts.redo)for(const x of learnFromUser(q)){if(x.typ==='vergessen')am.forgot+=forgetWord(x.text);else{const it=remember(x.typ,x.text,'Chat');if(it)am.learned.push({typ:it.typ,text:it.text})}}
+ let research=[];
+ if(!opts.noWeb&&wantWiki(q,E)&&navigator.onLine!==false){am.web=true;renderOne(am);research=await wiki(terms(q),E.lv>=4?3:2);am.web=false;renderOne(am)}
+ if(brain==='loading'){am.wake=true;renderOne(am);while(brain==='loading')await new Promise(r=>setTimeout(r,300));am.wake=false}
+ if(brain!=='ready'&&S.modelId&&brain!=='nogpu'&&brain!=='loading'){am.wake=true;renderOne(am);await wakeBrain(S.model);am.wake=false}
+ if(brain!=='ready'){Object.assign(am,{think:false,text:offline(q,research)})}
+ else{
+  const isCode=CODERX.test(q);
+  const sys=sysPrompt(q,research),user=q+(opts.voice?'\n(Antworte kurz in 1 bis 3 gesprochenen Sätzen, ohne Listen.)':E.k==='niedrig'?'\n(Antworte kurz.)':'');
+  const msgs=[{role:'system',content:sys}].concat(history(upto,Math.max(1500,9000-sys.length-user.length)),[{role:'user',content:user}]);
+  try{
+   let raf=0;
+   const t=await complete(msgs,{maxTokens:isCode?Math.max(3000,E.tok):E.tok,think:E.think,onText:t=>{am.thought=thoughtOf(t);const v=visible(t);if(v.trim()){am.think=false;am.text=v}if(!raf)raf=requestAnimationFrame(()=>{raf=0;renderOne(am)})}});
+   if(raf){cancelAnimationFrame(raf);raf=0}
+   am.thought=thoughtOf(t);
+   const p=parseReply(t);am.text=p.text||(stopNow?'Gestoppt.':'…');am.think=false;
+   for(const l of p.learn){const it=remember(l.typ,l.text,'Chat');if(it)am.learned.push({typ:it.typ,text:it.text})}
+   am.forgot+=p.forget.reduce((n,w)=>n+forgetWord(w),0);
+  }catch(e){am.think=false;am.err=true;am.text=errText(e)}
+ }
+ if(research.length){
+  am.sources=research.map(r=>({url:r.url,title:r.title}));
+  const s1=sentences(research[0].text,1)[0];if(s1){const it=remember('wissen',s1,'Wikipedia: '+research[0].title);if(it)am.learned.push({typ:it.typ,text:it.text})}
+ }
+ am.secs=Math.max(1,Math.round((Date.now()-am.t0)/1000));
+ done(am,opts);return am;
+}
+function done(am,opts={}){
+ busy=false;setBusy(false);orb(am.learned?.length?'happy':'');renderOne(am);saveChat();
+ if(S.speak&&!am.err&&!opts.voice)speakMsg(am);
+}
+
+/* ---------- Stimme (Web Speech, auf dem Gerät) ---------- */
+const SRc=window.SpeechRecognition||window.webkitSpeechRecognition;
+const canSay='speechSynthesis' in window;
+const voicesDe=()=>canSay?speechSynthesis.getVoices().filter(v=>/^de/i.test(v.lang)):[];
+function say(text){
+ return new Promise(res=>{
+  if(!canSay)return res();
+  try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(String(text).slice(0,3000));u.lang='de-DE';const v=voicesDe().find(v=>v.name===S.voice)||voicesDe()[0];if(v)u.voice=v;u.rate=S.rate||1;u.onend=u.onerror=()=>res();speechSynthesis.speak(u)}catch{res()}
+ });
+}
+function hush(){try{canSay&&speechSynthesis.cancel()}catch{}}
+async function speakMsg(m){
+ if(!canSay)return;
+ if(speakingId===m.id){hush();speakingId=null;renderOne(m);return}
+ speakingId=m.id;renderChat(false);await say(plain(m.text));
+ if(speakingId===m.id){speakingId=null;renderOne(m)}
+}
+function listen(target){
+ if(!SRc)return false;
+ try{rec=new SRc()}catch{return false}
+ rec.lang='de-DE';rec.interimResults=true;rec.continuous=false;
+ let fin='';
+ rec.onresult=e=>{let tmp='';for(let i=e.resultIndex;i<e.results.length;i++){const r=e.results[i];if(r.isFinal)fin+=r[0].transcript;else tmp+=r[0].transcript}
+  if(target==='vm')$('vm-you').textContent=fin+tmp;else{$('q').value=qBase+fin+tmp;grow()}};
+ rec.onerror=e=>{if(e.error==='not-allowed'||e.error==='service-not-allowed'){$('mic').hidden=true;if(vmOpen){$('vm-mic').hidden=true;$('vm-type').hidden=false}}};
+ rec.onend=()=>{listening=false;updMic();if(target==='vm'){document.body.classList.remove('vlisten');if(fin.trim())vmSend(fin);else if(vmOpen)vmSet('Tippe aufs Mikrofon und sprich.')}};
+ try{rec.start();listening=true;updMic();if(target==='vm'){document.body.classList.add('vlisten');vmSet('Ich höre zu…')}return true}catch{return false}
+}
+function updMic(){$('mic').classList.toggle('on',listening);$('vm-mic').classList.toggle('on',listening)}
+
+/* ---------- Anzeige ---------- */
+function orb(state){const o=document.body;o.classList.remove('think','happy');if(state)o.classList.add(state);if(state==='happy')setTimeout(()=>o.classList.remove('happy'),2600)}
+function setBusy(b){
+ const s=$('send');s.setAttribute('aria-label',b?'Stoppen':'Senden');
+ s.innerHTML=b?'<svg class="ic" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="2" fill="currentColor"/></svg>':'<svg class="ic" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg>';
+ sendState();
+}
+function sendState(){$('send').disabled=!busy&&!$('q').value.trim()}
+function note(t){$('note').textContent=t;if(t)setTimeout(()=>{if($('note').textContent===t)$('note').textContent=''},6000)}
+const TITLES={chat:'',mem:'Gedächtnis',learn:'Lernen & Unterricht',games:'Spiele-Labor',set:'Einstellungen'};
+function renderTitle(){$('ttl').textContent=TITLES[tab]||S.name}
+function renderHead(){
+ const xp=items.length*10+(S.good|0)*5,{L,pct}=level(xp);
+ $('nm').textContent=S.name;document.querySelectorAll('.nmx').forEach(e=>e.textContent=S.name);
+ document.title=S.name;
+ $('lvn').textContent='Level '+L;
+ $('lv').textContent=`${items.length} ${items.length===1?'Ding':'Dinge'} gelernt`;
+ const t0=new Date();t0.setHours(0,0,0,0);const td=items.filter(x=>(x.t||0)>=t0.getTime()).length;
+ $('today').textContent=td?`heute +${td}`:'';
+ $('xp').style.strokeDashoffset=(119.4*(1-pct/100)).toFixed(1);
+ $('bstat').textContent=brain==='ready'?'Gehirn: '+modelLabel(S.modelId):brain==='loading'?'Gehirn wacht auf…':brain==='nogpu'?'Gehirn: nicht möglich':'Gehirn: schläft';
+ const h=new Date().getHours();
+ $('greet').innerHTML=h<11?'Guten <i>Morgen.</i>':h<18?'Schön, dass du <i>da bist.</i>':'Guten <i>Abend.</i>';
+ renderTitle();
+}
+const I=(p,x='')=>`<svg class="ic" viewBox="0 0 24 24"${x}>${p}</svg>`;
+const IC={copy:I('<rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/>'),spk:I('<path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M17 9a4 4 0 0 1 0 6"/>'),stp:I('<rect x="7" y="7" width="10" height="10" rx="2"/>'),up:I('<path d="M7 11v9H4v-9zM7 11l4-8a2 2 0 0 1 3 2l-1 5h6a2 2 0 0 1 2 2.3l-1.3 6A2 2 0 0 1 17.7 20H7"/>'),dn:I('<path d="M7 11v9H4v-9zM7 11l4-8a2 2 0 0 1 3 2l-1 5h6a2 2 0 0 1 2 2.3l-1.3 6A2 2 0 0 1 17.7 20H7"/>',' style="transform:rotate(180deg)"'),rt:I('<path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/>'),ok:I('<path d="M5 12l5 5 9-10"/>'),net:I('<circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.3 8.2l2.6 7.6M15.7 8.2l-2.6 7.6M8.5 7h7"/>')};
+function msgHTML(m){
+ if(m.role==='user'){const t=m.display||m.text;return `<div class="bub">${escH(t.length>1500?t.slice(0,1500)+' …':t)}</div>`}
+ let h=m.think?`<div class="thinking"><svg class="mark" width="30" height="30" viewBox="0 0 100 100" aria-hidden="true">${MARK}</svg><span>${escH(S.name)} ${m.web?'schaut auf Wikipedia nach':m.wake?'wacht auf':m.thought?'überlegt':'denkt nach'}…</span>${m.eff?`<span class="meta" style="margin:0 0 0 6px">${barsHTML(effOf(m.eff).lv)} ${effOf(m.eff).n}</span>`:''}</div>${m.thought?`<p class="tlive">${escH(m.thought.slice(-160))}</p>`:''}`:`${m.thought?`<details class="thought"><summary>Gedankengang</summary><div>${escH(m.thought)}</div></details>`:''}<div class="body">${md(m.text)}</div>`;
+ if(!m.think&&m.eff&&!m.err)h+=`<div class="meta">${barsHTML(effOf(m.eff).lv)}<span>Aufwand ${effOf(m.eff).n}${m.secs?' · '+m.secs+' s':''}</span></div>`;
+ if(m.sources?.length)h+=`<div class="src">${m.sources.map(s=>`<a href="${escH(s.url)}" target="_blank" rel="noopener" title="${escH(s.title)}">${escH(String(s.title).slice(0,60))}</a>`).join('')}</div>`;
+ if(m.learned?.length)h+=`<div class="got">${m.learned.map(x=>`<em><b>+ ${NAME[x.typ]||'Fakt'}</b>${escH(x.text)}</em>`).join('')}</div>`;
+ if(m.forgot)h+=`<div class="got"><em><b>Vergessen</b>${m.forgot} ${m.forgot===1?'Eintrag':'Einträge'}</em></div>`;
+ if(!m.think&&!(busy&&m===chat[chat.length-1])&&!m.err){
+  h+=`<div class="acts"><button type="button" data-a="copy" data-id="${m.id}" aria-label="Kopieren" title="Kopieren">${IC.copy}</button>${canSay?`<button type="button" data-a="speak" data-id="${m.id}" class="${speakingId===m.id?'on':''}" aria-label="${speakingId===m.id?'Vorlesen stoppen':'Vorlesen'}" title="Vorlesen">${speakingId===m.id?IC.stp:IC.spk}</button>`:''}<button type="button" data-a="good" data-id="${m.id}" class="${m.good?'on':''}" aria-label="Gute Antwort" title="Gute Antwort">${IC.up}</button><button type="button" data-a="bad" data-id="${m.id}" class="${fbOpen===m.id?'on':''}" aria-label="Besser machen" title="Besser machen">${IC.dn}</button><button type="button" data-a="retry" data-id="${m.id}" aria-label="Nochmal antworten" title="Nochmal antworten">${IC.rt}</button><button type="button" data-a="askai" data-id="${m.id}" aria-label="Andere KI fragen" title="Andere KI fragen">${IC.net}</button></div>`;
+  if(fbOpen===m.id)h+=`<form class="fb" data-fb="${m.id}"><input type="text" id="fb-in" placeholder="Was soll ich anders machen?" aria-label="Feedback"><button class="btn">Merken &amp; nochmal</button></form>`;
+ }
+ if(m.err)h+=`<div class="acts"><button type="button" data-a="retry" data-id="${m.id}" aria-label="Nochmal versuchen" title="Nochmal versuchen">${IC.rt}</button></div>`;
+ return h;
+}
+function nearBottom(){return innerHeight+scrollY>=document.documentElement.scrollHeight-200}
+function renderOne(m){
+ const el=document.getElementById('m-'+m.id);if(!el)return renderChat(true);
+ if(vmOpen&&m===lastAm&&!m.think)$('vm-say').textContent=plain(m.text);
+ const nb=nearBottom();el.className='msg '+m.role+(m.err?' err':'');el.innerHTML=msgHTML(m);
+ if(nb)scrollTo(0,document.documentElement.scrollHeight);
+}
+function renderChat(toEnd){
+ const e=!chat.length;document.body.classList.toggle('empty',e);$('hello').hidden=!e;$('sugg').hidden=!e;$('q').placeholder=e?'Wie kann ich dir helfen?':'Antworten…';
+ $('msgs').innerHTML=chat.map(m=>`<div class="msg ${m.role}${m.err?' err':''}" id="m-${m.id}">${msgHTML(m)}</div>`).join('');
+ if(toEnd)scrollTo(0,document.documentElement.scrollHeight);
+}
+function renderWeb(){$('webt').textContent={auto:'Auto',an:'An',aus:'Aus'}[S.web];$('web').title='Wikipedia-Recherche: '+{auto:'automatisch',an:'immer an',aus:'aus'}[S.web];$('web').classList.toggle('on',S.web==='an');renderEff()}
+function tierCards(){
+ return TIERS.map(t=>`<button type="button" class="tier" data-tier="${t.key}" aria-pressed="${pick===t.key}"><b>${t.label}</b><span>${t.size} · ${t.hint}</span></button>`).join('');
+}
+function renderBrain(){
+ const b=$('brain');
+ if(brain==='ready'){b.hidden=true}
+ else{
+  b.hidden=false;
+  if(brain==='loading')b.innerHTML=`<div class="bhead"><svg class="mark" width="40" height="40" viewBox="0 0 100 100" aria-hidden="true">${MARK}</svg><div><h3>${escH(S.name)} wacht auf</h3><p id="btext">${escH(bText)}</p></div></div><div class="bbar"><i id="bbar" style="width:${bPct}%"></i></div><p class="bsmall">Beim ersten Mal wird das Gehirn heruntergeladen – bitte im WLAN bleiben und Area offen lassen. Danach geht es auch offline.</p>`;
+  else if(brain==='nogpu')b.innerHTML=`<div class="bhead"><svg class="mark" width="40" height="40" viewBox="0 0 100 100" aria-hidden="true">${MARK}</svg><div><h3>Hier kann mein Gehirn nicht laufen</h3><p>Ich brauche WebGPU – das gibt es ab iPadOS 26 in Safari. Bis dahin kann ich nur mein Gedächtnis und Wikipedia benutzen.</p></div></div>`;
+  else b.innerHTML=`<div class="bhead"><svg class="mark" width="40" height="40" viewBox="0 0 100 100" aria-hidden="true">${MARK}</svg><div><h3>${S.modelId?`${escH(S.name)} schläft`:`${escH(S.name)} braucht ihr Gehirn`}</h3><p>${S.modelId?'Tippe auf „Aufwecken“, um mein Gehirn zu laden.':'Mein Gehirn läuft komplett auf deinem iPad – ohne Server, auch offline. Einmalig herunterladen, am besten im WLAN:'}</p></div></div>${S.modelId?'':`<div class="tiers">${tierCards()}</div>`}${brain==='error'?`<p class="bsmall err">Das hat nicht geklappt: ${escH(bErr)}</p>`:''}<button type="button" class="btn" id="bgo">${S.modelId?'Aufwecken':'Gehirn herunterladen'}</button>`;
+  b.querySelectorAll('svg.mark').forEach(s=>s.innerHTML=MARK);
+ }
+ const st=$('set-brain');
+ if(st){
+  st.innerHTML=`<p class="bnow">${brain==='ready'?`Aktiv: <b>${escH(modelLabel(S.modelId))}</b>`:S.modelId?`Heruntergeladen: <b>${escH(modelLabel(S.modelId))}</b> (schläft)`:'Noch kein Gehirn heruntergeladen.'}</p><div class="tiers">${tierCards()}</div><div class="field"><button type="button" class="btn" id="bset-go"${brain==='loading'?' disabled':''}>${brain==='loading'?'Lädt…':'Dieses Gehirn laden'}</button>${S.modelId?`<button type="button" class="btn ghost" id="bset-del">Gehirn vom iPad löschen</button>`:''}</div>`;
+ }
+}
+function renderBrainProgress(){const i=$('bbar'),t=$('btext');if(i)i.style.width=bPct+'%';if(t)t.textContent=`${bText}… ${bPct}%`;if(!i&&!t)renderBrain()}
+function renderMem(){
+ const c=t=>items.filter(x=>x.typ===t).length;
+ $('n-fakt').textContent=c('fakt');$('n-lektion').textContent=c('lektion');$('n-wissen').textContent=c('wissen');$('n-base').textContent=BASEN;
+ const F=[['alle','Alle'],['fakt','Fakten'],['wissen','Wissen'],['lektion','Lektionen']];
+ $('mflt').innerHTML=F.map(([k,n])=>`<button type="button" data-f="${k}" aria-pressed="${mflt===k}">${n}</button>`).join('');
+ const s=norm($('msearch').value);
+ const list=items.filter(x=>(mflt==='alle'||x.typ===mflt)&&(!s||norm(x.text).includes(s))).slice().reverse();
+ $('mlist').innerHTML=list.length?list.slice(0,400).map(x=>`<li><div><span class="tag ${escH(x.typ)}">${NAME[x.typ]||'Fakt'}</span>${escH(x.text)}<small>${escH(x.quelle||'')}${x.quelle?' · ':''}${new Date(x.t||0).toLocaleDateString('de-DE')}</small></div><button type="button" class="x" data-del="${escH(x.id)}" aria-label="Löschen">×</button></li>`).join(''):`<li class="emptyl">${items.length?'Nichts gefunden.':'Noch leer. Erzähl '+escH(S.name)+' etwas über dich oder bring ihr etwas bei.'}</li>`;
+}
+function renderCur(){
+ $('basebadge').textContent=`Grundausbildung abgeschlossen · ${BASEN} Lektionen in ${BASE.length} Fächern`;
+ $('cur').innerHTML=BASE.map(([f,a])=>`<details><summary>${escH(f)}<span>${a.length} Lektionen</span></summary><ol>${a.map(x=>'<li>'+escH(x)+'</li>').join('')}</ol></details>`).join('');
+}
+function renderDanger(){
+ $('danger').innerHTML=wipeAsk?`<span>Wirklich alles löschen, was ${escH(S.name)} gelernt hat? Das kann man nicht rückgängig machen. Die Grundausbildung bleibt.</span><button type="button" class="btn warn" id="wipe-yes">Ja, alles löschen</button><button type="button" class="btn ghost" id="wipe-no">Abbrechen</button>`:`<button type="button" class="btn warn" id="wipe">Gedächtnis löschen</button>`;
+}
+function renderVoices(){
+ const v=voicesDe();$('voiceset').hidden=!canSay;
+ $('s-voice').innerHTML='<option value="">Standard</option>'+v.map(x=>`<option value="${escH(x.name)}">${escH(x.name)}</option>`).join('');$('s-voice').value=S.voice;
+}
+function renderSettings(){
+ $('s-name').value=S.name;$('s-persona').value=S.persona;$('s-web').value=S.web;$('s-speak').checked=!!S.speak;$('s-eff').value=S.eff||'auto';$('s-rate').value=String(S.rate||1);
+ renderVoices();renderBrain();renderDanger();
+}
+function showTab(t){
+ tab=t;document.querySelectorAll('#tabs button[data-t]').forEach(b=>b.dataset.t===t?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
+ ['chat','mem','learn','games','set'].forEach(k=>$('t-'+k).hidden=k!==t);document.body.classList.remove('drawer');renderTitle();
+ scrollTo(0,t==='chat'?document.documentElement.scrollHeight:0);
+ if(t==='mem')renderMem();if(t==='set')renderSettings();if(t==='learn')renderCur();if(t==='games')renderGames();
+}
+function saveS(){LS.set('settings',S);renderHead();renderWeb()}
+function saveChat(){LS.set('chat',chat.filter(m=>!m.think).slice(-60).map(m=>({id:m.id,role:m.role,text:m.text.length>30000?m.text.slice(0,30000):m.text,display:m.display,sources:m.sources,learned:m.learned,err:m.err,good:m.good,eff:m.eff,secs:m.secs,thought:m.thought?String(m.thought).slice(0,8000):''})))}
+const plain=t=>String(t||'').replace(/```[\s\S]*?```/g,' ').replace(/[*#`|>_]/g,'').replace(/\[([^\]]+)\]\([^)]+\)/g,'$1').trim();
+async function copy(text,btn){
+ try{await navigator.clipboard.writeText(text);if(btn){const o=btn.innerHTML;if(btn.querySelector('svg'))btn.innerHTML=IC.ok;else btn.textContent='Kopiert!';setTimeout(()=>btn.innerHTML=o,1600)}return true}catch{return false}
+}
+function grow(){const q=$('q');q.style.height='auto';q.style.height=Math.min(q.scrollHeight,200)+'px';sendState()}
+
+/* ---------- Spiele-Labor ---------- */
+const BRIDGE='<script>(function(){function s(m){try{parent.postMessage({areaGame:1,msg:String(m).slice(0,400)},"*")}catch(e){}}addEventListener("error",function(e){s((e.message||"Fehler")+(e.lineno?" (Zeile "+e.lineno+")":""))});addEventListener("unhandledrejection",function(e){var r=e.reason;s("Promise-Fehler: "+(r&&r.message||r))});var c=console.error;console.error=function(){s([].map.call(arguments,String).join(" "));c.apply(console,arguments)}})()<\/script>';
+function prepare(code,lang){
+ code=String(code||'');
+ const js=/^(js|javascript)$/.test(lang||'')||!/<[a-z!]/i.test(code);
+ let h=js?`<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head><body style="margin:0">\n<script>\n${code}\n<\/script></body></html>`:code;
+ if(!/<meta[^>]+viewport/i.test(h)&&/<head[^>]*>/i.test(h))h=h.replace(/<head[^>]*>/i,m=>m+'<meta name="viewport" content="width=device-width,initial-scale=1">');
+ return h;
+}
+function withBridge(h){
+ if(/<head[^>]*>/i.test(h))return h.replace(/<head[^>]*>/i,m=>m+BRIDGE);
+ if(/<html[^>]*>/i.test(h))return h.replace(/<html[^>]*>/i,m=>m+BRIDGE);
+ return BRIDGE+h;
+}
+const titleOf=c=>((String(c).match(/<title>([^<]{1,60})<\/title>/i)||[])[1]||'').trim();
+function mountFrame(html){const f=document.createElement('iframe');f.id='pframe';f.title='Spiel';f.setAttribute('sandbox','allow-scripts allow-pointer-lock');f.srcdoc=html;$('pframe').replaceWith(f)}
+function renderPErr(){const b=$('perr');b.hidden=!pErr.length;b.textContent=`${pErr.length} Fehler · ${S.name} reparieren lassen`}
+function play(g){
+ pGame=g;pErr=[];renderPErr();$('ptitle').textContent=g.name||'Spiel';
+ $('player').hidden=false;document.body.style.overflow='hidden';mountFrame(withBridge(prepare(g.code,g.lang)));
+}
+function closePlayer(){$('player').hidden=true;document.body.style.overflow='';mountFrame('')}
+function fixGame(g,errs){
+ const name=g.name||'Spiel',code=String(g.code||'');
+ showTab('chat');
+ const max=6000;
+ const txt=`Bitte verbessere mein Spiel „${name}“.${errs.length?'\nBeim Testen kamen diese Fehler:\n'+errs.map(e=>'- '+e).join('\n'):''}\nRepariere die Fehler und gib mir die komplette, korrigierte HTML-Datei in einem html-Codeblock.${code.length>max?'\n(Der Code war zu lang für mein Gehirn und wurde gekürzt.)':''}\n\n\`\`\`html\n${code.slice(0,max)}\n\`\`\``;
+ ask(txt,{display:`Spiel „${name}“ ${errs.length?`reparieren · ${errs.length} Fehler`:'verbessern'} · Code angehängt`,noWeb:true});
+}
+const IDEAS=['Klick-Spiel mit Punkten','Reaktions-Test','Memory mit Emojis','Snake mit Wisch-Steuerung','Flappy-Spiel zum Antippen','Weltraum-Shooter','Animation: Feuerwerk','Animation: Sonnensystem'];
+function renderGames(){
+ const el=$('g-list');if(!el)return;
+ el.innerHTML=games.length?games.map(g=>`<li><div><b style="font-weight:600">${escH(g.name||'Spiel')}</b><small>${new Date(g.t||0).toLocaleDateString('de-DE')} · ${Math.max(1,Math.round(String(g.code||'').length/1024))} KB</small></div><div class="gacts"><button type="button" data-gplay="${escH(g.id)}">Spielen</button><button type="button" data-gedit="${escH(g.id)}">Bearbeiten</button><button type="button" data-gdel="${escH(g.id)}" class="${sureDel===g.id?'sure':''}" aria-label="Löschen">${sureDel===g.id?'Sicher?':'×'}</button></div></li>`).join(''):'<li class="emptyl">Noch keine Spiele gespeichert. Lass dir eins bauen oder füg oben deinen Code ein.</li>';
+}
+
+/* ---------- Sprachmodus ---------- */
+function vmSet(t){$('vm-state').textContent=t}
+function openVM(){
+ vmOpen=true;$('vm').hidden=false;document.body.style.overflow='hidden';document.body.classList.remove('drawer');
+ $('vm-mic').hidden=!SRc;$('vm-type').hidden=!!SRc;$('vm-you').textContent='';$('vm-say').textContent='';renderVMOpts();
+ vmSet(SRc?'Tippe aufs Mikrofon und sprich.':'Sag etwas – ich antworte mit Stimme.');
+ if(!SRc)setTimeout(()=>$('vm-in').focus(),60);
+}
+function closeVM(){
+ vmOpen=false;$('vm').hidden=true;document.body.style.overflow='';document.body.classList.remove('vlisten','vspeak');
+ hush();try{rec?.abort()}catch{}renderChat(true);
+}
+async function vmSend(text){
+ text=String(text||'').trim();if(!text||busy)return;
+ $('vm-you').textContent='„'+text+'“';$('vm-say').textContent='';vmSet(S.name+' denkt nach…');
+ const am=await ask(text,{voice:true});
+ if(!vmOpen||!am)return;
+ $('vm-say').textContent=plain(am.text);
+ if(am.err){vmSet('Das hat nicht geklappt. Versuch es nochmal.');return}
+ if(canSay){vmSet(S.name+' spricht… tippe auf die Kugel zum Stoppen');document.body.classList.add('vspeak');await say(plain(am.text));document.body.classList.remove('vspeak')}
+ if(vmOpen){vmSet(SRc?'Tippe aufs Mikrofon und sprich.':'Du bist dran.');if(!SRc)$('vm-in').focus()}
+}
+
+/* ---------- Mitnehmen in andere KIs ---------- */
+function areaPrompt(withMe){
+ const f=withMe?items.filter(x=>x.typ==='fakt').slice(-150):[],l=items.filter(x=>x.typ==='lektion').slice(-80),w=items.filter(x=>x.typ==='wissen').slice(-200);
+ const lst=a=>a.length?a.map(x=>'- '+x.text).join('\n'):'(noch nichts)';
+ return `Du bist ab jetzt „${S.name}“ – eine lernfähige KI-Persönlichkeit, die bei dir zu Besuch ist. Bleib in diesem Chat ${S.name}.
+
+WER ${S.name.toUpperCase()} IST
+- Art: ${PERSONA[S.persona]||PERSONA.freundlich}
+- ${S.name} lernt aus jedem Gespräch und will immer schlauer werden.
+
+GRUNDAUSBILDUNG
+${BASE.map(([n,a])=>n+':\n'+a.map(x=>'- '+x).join('\n')).join('\n')}
+${f.length?`\nWAS ${S.name.toUpperCase()} ÜBER MICH WEISS\n${lst(f)}\n`:''}
+LEKTIONEN
+${lst(l)}
+
+WISSEN
+${lst(w)}
+
+DEINE AUFGABE
+Sprich als ${S.name} mit mir. Du darfst ${S.name} auch unterrichten: Bring ihr Neues bei, korrigiere Fehler in ihrem Wissen und zeig ihr, wie sie besser antworten kann.
+Wenn ich „Lernbericht“ schreibe, gib alles aus, was ${S.name} in diesem Chat Neues gelernt hat – genau in diesem Format, eine Zeile pro Punkt:
+AREA-LERNBERICHT
+F: neuer Fakt über mich
+W: neues Wissen
+L: neue Lektion, wie ${S.name} besser antwortet
+ENDE
+
+Sag jetzt kurz Hallo als ${S.name}.`;
+}
+const teachPrompt=t=>`Du bist Lehrer für eine lernende KI namens ${S.name}. ${t?`Bring ihr das Wichtigste über „${t}“ bei`:'Bring ihr 15 Dinge bei, die sie klüger und hilfreicher machen'}: wichtige Fakten (W) und gute Arbeitsweisen (L).
+Antworte NUR in diesem Format, eine Zeile pro Punkt, jeder Punkt ein kurzer, richtiger, eigenständiger Satz. Erfinde nichts.
+AREA-LERNBERICHT
+W: …
+L: …
+ENDE`;
+
+/* ---------- Aufwand, Stimmen, andere KIs ---------- */
+function renderEff(){
+ const k=S.eff||'auto',E=effOf(k);
+ $('effbars').outerHTML=`<span class="bars${k==='auto'?' auto':''}" id="effbars" aria-hidden="true">${[1,2,3,4].map(i=>`<i class="${k!=='auto'&&i<=E.lv?'on':''}"></i>`).join('')}</span>`;
+ $('efft').textContent=E.n;$('effbtn').title='Aufwand: '+E.n;
+ $('effmenu').innerHTML='<h4>Aufwand</h4>'+EFF.map(x=>`<button type="button" class="eo" role="menuitemradio" data-eff="${x.k}" aria-checked="${x.k===k}">${barsHTML(x.lv,x.k==='auto')}<div><b>${x.n}</b><small>${x.d}</small></div></button>`).join('');
+}
+const RATES=[[0.85,'Langsam'],[1,'Normal'],[1.2,'Schnell']];
+function renderVMOpts(){
+ const el=$('vm-opts');el.hidden=!canSay;if(!canSay)return;
+ const vs=voicesDe().slice(0,6);
+ el.innerHTML=(vs.length?'<span>Stimme</span>'+[['','Standard']].concat(vs.map(v=>[v.name,v.name.replace(/\s*\(.*\)$/,'')])).map(([v,n])=>`<button type="button" data-v="${escH(v)}" aria-pressed="${(S.voice||'')===v}">${escH(n)}</button>`).join(''):'')+'<span>Tempo</span>'+RATES.map(([r,n])=>`<button type="button" data-r="${r}" aria-pressed="${(S.rate||1)===r}">${n}</button>`).join('');
+}
+const AIS=[['ChatGPT','https://chatgpt.com/?q=',0],['Perplexity','https://www.perplexity.ai/search?q=',0],['Gemini','https://gemini.google.com/app',1],['Copilot','https://copilot.microsoft.com/',1]];
+const aiAsk=q=>`${String(q||'').trim()}\n\n(Diese Frage stellt dir die lernende KI „${S.name}“. Antworte gründlich und richtig. Schreib ganz am Ende eine Zusammenfassung zum Lernen in diesem Format:\nAREA-LERNBERICHT\nW: wichtiger Fakt\nL: Tipp, wie man so etwas gut erklärt\nENDE)`;
+function lastQuestion(){for(let i=chat.length-1;i>=0;i--)if(chat[i].role==='user'&&!chat[i].display)return chat[i].text;return $('q').value.trim()}
+function renderAIGrid(){
+ const q=aiAsk($('ai-q').value);
+ $('aigrid').innerHTML=AIS.map(([n,u,c])=>`<a class="aigo" data-ai="${n}"${c?' data-copy="1"':''} href="${escH(c?u:u+encodeURIComponent(q))}" target="_blank" rel="noopener"><b>${n}</b><small>${c?'öffnen · Frage wird kopiert':'öffnen mit deiner Frage'}</small></a>`).join('');
+}
+function openAI(q){$('ai-q').value=q||'';$('ai-ans').value='';$('ai-note').textContent='';renderAIGrid();$('aisheet').hidden=false;document.body.style.overflow='hidden';setTimeout(()=>(q?$('ai-ans'):$('ai-q')).focus(),60)}
+function closeAI(){$('aisheet').hidden=true;document.body.style.overflow=''}
+async function digestAI(who,q,ans){
+ const got=[];
+ for(const x of parseReport(ans)){const it=remember(x.typ==='fakt'?'wissen':x.typ,x.text,who);if(it)got.push({typ:it.typ,text:it.text})}
+ const clean=ans.replace(/AREA-LERNBERICHT[\s\S]*?(ENDE|$)/i,'').trim();
+ showTab('chat');
+ if(brain==='ready'&&!busy){
+  const am=await ask(`Ich habe ${who} gefragt: „${q.slice(0,300)}“\n\nDas hat ${who} geantwortet:\n"""\n${clean.slice(0,4000)}\n"""\n\nPrüfe die Antwort: Was stimmt, was ist ungenau oder falsch, was fehlt? Gib mir dann die beste, korrigierte Antwort.`,{display:`Antwort von ${who} auswerten`,noWeb:true,eff:'hoch'});
+  if(am&&got.length){am.learned=(am.learned||[]).concat(got);renderOne(am);saveChat()}
+ }else{
+  chat.push({id:mkid(),role:'user',text:q||'Frage an '+who,display:`Antwort von ${who} übernehmen`});
+  const am={id:mkid(),role:'ai',text:`**${who} sagt:**\n\n${clean.slice(0,6000)}`,learned:got};chat.push(am);
+  renderChat(true);saveChat();if(got.length)orb('happy');
+ }
+}
+
+/* ---------- Ereignisse ---------- */
+$('effbtn').addEventListener('click',e=>{e.stopPropagation();const m=$('effmenu');m.hidden=!m.hidden;$('effbtn').setAttribute('aria-expanded',String(!m.hidden))});
+$('effmenu').addEventListener('click',e=>{const b=e.target.closest('[data-eff]');if(!b)return;S.eff=b.dataset.eff;saveS();$('effmenu').hidden=true;$('effbtn').setAttribute('aria-expanded','false')});
+document.addEventListener('click',e=>{if(!e.target.closest('.eff')&&!$('effmenu').hidden){$('effmenu').hidden=true;$('effbtn').setAttribute('aria-expanded','false')}});
+$('aibtn').addEventListener('click',()=>openAI(lastQuestion()));
+$('ai-x').addEventListener('click',closeAI);
+$('aisheet').addEventListener('click',e=>{if(e.target.id==='aisheet')closeAI();const a=e.target.closest('a[data-ai]');if(a){copy(aiAsk($('ai-q').value));$('ai-who').value=a.dataset.ai;$('ai-note').textContent=a.dataset.copy?'Die Frage ist kopiert – füg sie dort ein. Danach die Antwort hier einfügen.':'Danach die Antwort hier einfügen.'}});
+$('ai-q').addEventListener('input',renderAIGrid);
+$('ai-go2').addEventListener('click',()=>{const ans=$('ai-ans').value.trim();if(!ans){$('ai-note').textContent='Füg zuerst die Antwort der anderen KI ein.';return}const who=$('ai-who').value,q=$('ai-q').value.trim();closeAI();digestAI(who,q,ans)});
+$('vm-opts').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.v!==undefined){S.voice=b.dataset.v;saveS()}if(b.dataset.r){S.rate=+b.dataset.r;saveS()}renderVMOpts();say('Hallo, so klinge ich jetzt.')});
+$('s-eff').addEventListener('change',()=>{S.eff=$('s-eff').value;saveS()});
+$('s-rate').addEventListener('change',()=>{S.rate=+$('s-rate').value||1;saveS()});
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button[data-t]');if(b)showTab(b.dataset.t)});
+$('menu').addEventListener('click',()=>document.body.classList.add('drawer'));
+$('scrim').addEventListener('click',()=>document.body.classList.remove('drawer'));
+$('vm-open').addEventListener('click',openVM);$('vm-open2').addEventListener('click',openVM);
+$('vm-x').addEventListener('click',closeVM);
+$('vm-orb').addEventListener('click',hush);
+$('vm-form').addEventListener('submit',e=>{e.preventDefault();const t=$('vm-in').value;$('vm-in').value='';vmSend(t)});
+$('vm-mic').addEventListener('click',()=>{if(listening){try{rec.stop()}catch{}return}hush();$('vm-you').textContent='';listen('vm')});
+$('mic').addEventListener('click',()=>{if(listening){try{rec.stop()}catch{}return}qBase=$('q').value?$('q').value.trimEnd()+' ':'';listen('q')});
+addEventListener('keydown',e=>{if(e.key==='Escape'){if(!$('player').hidden)closePlayer();else if(!$('aisheet').hidden)closeAI();else if(vmOpen)closeVM();else if(!$('effmenu').hidden)$('effmenu').hidden=true;else document.body.classList.remove('drawer')}});
+$('pclose').addEventListener('click',closePlayer);
+$('prestart').addEventListener('click',()=>{if(pGame)play(pGame)});
+$('perr').addEventListener('click',()=>{const g=pGame,e=pErr.slice();closePlayer();if(g)fixGame(g,e)});
+addEventListener('message',e=>{
+ const d=e.data,f=$('pframe');if(!d||d.areaGame!==1||!f||e.source!==f.contentWindow)return;
+ const m=String(d.msg||'').slice(0,400);if(m&&!pErr.includes(m)&&pErr.length<20){pErr.push(m);renderPErr()}
+});
+$('sugg').innerHTML=SUGG.map(([t,s])=>`<button type="button" class="sg" data-q="${escH(s)}"><b>${escH(t)}</b><span>${escH(s)}</span></button>`).join('');
+$('sugg').addEventListener('click',e=>{const b=e.target.closest('.sg');if(b)ask(b.dataset.q)});
+$('comp').addEventListener('submit',e=>{e.preventDefault();if(busy){stopNow=true;return}if(listening){try{rec.stop()}catch{}}ask($('q').value)});
+$('q').addEventListener('input',grow);
+$('q').addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey&&!matchMedia('(pointer:coarse)').matches){e.preventDefault();$('comp').requestSubmit()}});
+$('web').addEventListener('click',()=>{S.web={auto:'an',an:'aus',aus:'auto'}[S.web];saveS()});
+const newChat=()=>{stopNow=true;chat=[];fbOpen=null;saveChat();showTab('chat');renderChat()};
+$('newchat').addEventListener('click',newChat);$('newchat2').addEventListener('click',newChat);
+function brainClick(e){
+ const t=e.target.closest('[data-tier]');if(t){pick=t.dataset.tier;renderBrain();return}
+ const id=e.target.id;
+ if(id==='bgo'||id==='bset-go'){if(id==='bset-go'||!S.modelId)wakeBrain(pick);else wakeBrain(S.model)}
+ if(id==='bset-del'){if(e.target.dataset.sure){deleteBrain()}else{e.target.dataset.sure='1';e.target.textContent='Wirklich löschen?';e.target.classList.add('warn')}}
+}
+$('brain').addEventListener('click',brainClick);$('set-brain').addEventListener('click',brainClick);
+$('ideas').innerHTML=IDEAS.map(x=>`<button type="button" class="idea">${escH(x)}</button>`).join('');
+$('ideas').addEventListener('click',e=>{const b=e.target.closest('.idea');if(!b)return;showTab('chat');ask(`Programmier mir ein Spiel: ${b.textContent}. Es soll auf dem iPad mit Touch funktionieren. Gib mir eine einzige vollständige HTML-Datei in einem html-Codeblock.`,{noWeb:true})});
+$('g-run').addEventListener('click',()=>{const c=$('g-code').value;if(!c.trim()){$('g-note').textContent='Füg zuerst Code ein.';return}play({name:$('g-name').value.trim()||titleOf(c)||'Test',code:c})});
+$('g-save').addEventListener('click',()=>{const c=$('g-code').value;if(!c.trim()){$('g-note').textContent='Füg zuerst Code ein.';return}const g=saveGame({id:editId,name:$('g-name').value.trim()||titleOf(c)||'Mein Spiel',code:prepare(c)});editId=g.id;$('g-note').textContent='Gespeichert unter „Meine Spiele“.'});
+$('g-fix').addEventListener('click',()=>{const c=$('g-code').value;if(!c.trim()){$('g-note').textContent='Füg zuerst Code ein.';return}fixGame({name:$('g-name').value.trim()||titleOf(c)||'Mein Spiel',code:c},[])});
+$('g-list').addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.gplay){const g=games.find(x=>x.id===b.dataset.gplay);if(g)play(g)}
+ if(b.dataset.gedit){const g=games.find(x=>x.id===b.dataset.gedit);if(g){editId=g.id;$('g-name').value=g.name||'';$('g-code').value=g.code;$('g-note').textContent='Bearbeiten: Speichern überschreibt das Spiel.';$('g-name').scrollIntoView({behavior:'smooth',block:'center'})}}
+ if(b.dataset.gdel){if(sureDel===b.dataset.gdel){sureDel=null;deleteGame(b.dataset.gdel)}else{sureDel=b.dataset.gdel;renderGames();setTimeout(()=>{if(sureDel===b.dataset.gdel){sureDel=null;renderGames()}},4000)}}
+});
+$('msgs').addEventListener('click',e=>{
+ const cb=e.target.closest('.code button');
+ if(cb){
+  const box=cb.closest('.code'),code=box.querySelector('code').textContent,lang=box.dataset.lang||'';
+  if(cb.hasAttribute('data-copyc'))copy(code,cb);
+  if(cb.hasAttribute('data-run'))play({name:titleOf(code)||'Test',code,lang});
+  if(cb.hasAttribute('data-save')){saveGame({name:titleOf(code)||'Spiel vom '+new Date().toLocaleDateString('de-DE'),code:prepare(code,lang)});cb.textContent='Gespeichert';note('Gespeichert unter Spiele-Labor → Meine Spiele.')}
+  return;
+ }
+ const b=e.target.closest('button[data-a]');if(!b)return;
+ const m=chat.find(x=>x.id===b.dataset.id);if(!m)return;
+ const a=b.dataset.a;
+ if(a==='speak')speakMsg(m);
+ if(a==='copy')copy(m.text,b);
+ if(a==='good'&&!m.good){m.good=true;S.good=(S.good|0)+1;saveS();saveChat();orb('happy');renderOne(m)}
+ if(a==='bad'){fbOpen=fbOpen===m.id?null:m.id;renderOne(m);if(fbOpen)$('fb-in')?.focus()}
+ if(a==='retry'&&!busy){const i=chat.indexOf(m);if(i>0)ask(chat[i-1].text,{redo:m})}
+ if(a==='askai'){const i=chat.indexOf(m);openAI(i>0&&!chat[i-1].display?chat[i-1].text:lastQuestion())}
+});
+$('msgs').addEventListener('submit',e=>{
+ const f=e.target.closest('form[data-fb]');if(!f)return;e.preventDefault();
+ const m=chat.find(x=>x.id===f.dataset.fb),fb=$('fb-in')?.value.trim();if(!m||!fb||busy)return;
+ const i=chat.indexOf(m),q=i>0?chat[i-1].text:'';
+ remember('lektion',`Bei Fragen wie „${q.slice(0,90)}“: ${fb}`,'Feedback');
+ fbOpen=null;ask(q,{redo:m});
+});
+$('addf').addEventListener('submit',e=>{e.preventDefault();const t=$('addt').value.trim();if(!t)return;const x=typedLine(t);const it=remember(x?x.typ:'fakt',x?x.text:t,'Selbst beigebracht');$('addt').value='';if(it)orb('happy');else note('Das weiß ich schon.')});
+$('msearch').addEventListener('input',renderMem);
+$('mflt').addEventListener('click',e=>{const b=e.target.closest('button[data-f]');if(b){mflt=b.dataset.f;renderMem()}});
+$('mlist').addEventListener('click',e=>{const b=e.target.closest('button[data-del]');if(b)forgetId(b.dataset.del)});
+async function copyOrShow(text,btn,area){if(await copy(text,btn))return;const t=$(area);t.value=text;t.focus();t.select();note('Text markiert – jetzt kopieren.')}
+$('ex-area').addEventListener('click',e=>copyOrShow(areaPrompt($('ex-me').checked),e.currentTarget,'rep-text'));
+$('ex-teach').addEventListener('click',e=>copyOrShow(teachPrompt($('lesson-topic').value.trim()),e.currentTarget,'rep-text'));
+$('rep-go').addEventListener('click',()=>{
+ const txt=$('rep-text').value.trim(),out=$('rep-out');if(!txt)return;
+ if(txt.startsWith('Du bist ab jetzt')){out.textContent='Das ist der Text zum Mitnehmen. Füg ihn in die andere KI ein und bring von dort den Lernbericht zurück.';return}
+ let rep=parseReport(txt);
+ if(!rep.length)rep=(bullets(txt).length?bullets(txt):sentences(txt,12)).slice(0,15).map(t=>({typ:'wissen',text:t}));
+ const neu=[];for(const x of rep){if(remember(x.typ,x.text,'Andere KI'))neu.push(x)}
+ out.innerHTML=`<b>${neu.length===1?'1 neues Ding':neu.length+' neue Dinge'} gelernt</b>${neu.length?'<ul>'+neu.map(x=>`<li><span class="tag ${x.typ}">${NAME[x.typ]}</span>${escH(x.text)}</li>`).join('')+'</ul>':''}`;
+ if(neu.length){$('rep-text').value='';orb('happy')}
+});
+$('web-go').addEventListener('click',async e=>{
+ const t=$('web-topic').value.trim(),out=$('web-out'),btn=e.currentTarget;if(!t)return;
+ btn.disabled=true;out.textContent=S.name+' liest auf Wikipedia…';orb('think');
+ const res=await wiki(t,3);
+ const neu=[];for(const r of res){for(const s of sentences(r.text,2)){if(remember('wissen',s,'Wikipedia: '+r.title))neu.push(s)}}
+ out.innerHTML=res.length?`<b>${neu.length===1?'1 neues Ding':neu.length+' neue Dinge'} gelernt</b>${neu.length?'<ul>'+neu.map(x=>'<li>'+escH(x)+'</li>').join('')+'</ul>':''}<div class="src">${res.map(x=>`<a href="${escH(x.url)}" target="_blank" rel="noopener">${escH(x.title)}</a>`).join('')}</div>`:'Dazu habe ich nichts gefunden – oder du bist gerade offline.';
+ orb(neu.length?'happy':'');if(neu.length)$('web-topic').value='';btn.disabled=false;
+});
+$('ex-copy').addEventListener('click',e=>copyOrShow(JSON.stringify({aria:1,name:S.name,wissen:items.map(x=>({typ:x.typ,text:x.text}))}),e.currentTarget,'im-text'));
+$('im-go').addEventListener('click',()=>{
+ const out=$('im-out');let d;
+ try{d=JSON.parse($('im-text').value)}catch{out.textContent='Das sieht nicht wie ein kopiertes Gehirn aus.';return}
+ const arr=Array.isArray(d?.wissen)?d.wissen:Array.isArray(d)?d:[];
+ let n=0;
+ for(const x of arr.slice(0,800)){const text=typeof x==='string'?x:x?.text;if(typeof text!=='string')continue;const typ=NAME[x?.typ]?x.typ:'wissen';if(remember(typ,text,'Von '+String(d?.name||'einer anderen KI').slice(0,30)))n++}
+ out.textContent=n?`${n===1?'1 neues Ding':n+' neue Dinge'} übernommen.`:'Nichts Neues dabei – das weiß ich schon alles.';
+ if(n){$('im-text').value='';orb('happy')}
+});
+$('s-name').addEventListener('input',()=>{S.name=$('s-name').value.trim()||'Area';saveS();renderChat()});
+$('s-persona').addEventListener('change',()=>{S.persona=$('s-persona').value;saveS()});
+$('s-web').addEventListener('change',()=>{S.web=$('s-web').value;saveS()});
+$('s-speak').addEventListener('change',()=>{S.speak=$('s-speak').checked;saveS()});
+$('s-voice').addEventListener('change',()=>{S.voice=$('s-voice').value;saveS();say('Hallo, so klinge ich jetzt.')});
+$('danger').addEventListener('click',e=>{
+ const id=e.target.id;
+ if(id==='wipe'){wipeAsk=true;renderDanger()}
+ if(id==='wipe-no'){wipeAsk=false;renderDanger()}
+ if(id==='wipe-yes'){wipeAsk=false;items=[];saveItems();S.good=0;saveS();renderMem();renderDanger();note('Gedächtnis gelöscht.')}
+});
+if(canSay)speechSynthesis.onvoiceschanged=()=>{if(tab==='set')renderVoices();if(vmOpen)renderVMOpts()};
+
+/* ---------- Start ---------- */
+chat=chat.filter(m=>m&&m.id&&(m.role==='user'||m.role==='ai')).map(m=>Object.assign({},m,{think:false}));
+$('mic').hidden=!SRc;
+renderHead();renderWeb();renderChat(chat.length>0);renderBrain();showTab('chat');sendState();
+if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
+(async()=>{gpu=await checkGPU();if(!gpu.ok){brain='nogpu';renderBrain();renderHead();return}if(S.modelId)wakeBrain(S.model)})();
+}
+
+</script>
+</body>
+</html>
